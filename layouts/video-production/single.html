@@ -6,6 +6,15 @@
   (dict "name" "Corporate & brand films" "tag" "Company stories, launches and leadership messages" "inc" (slice "Concept and shot planning" "Filming at your office or our studio" "Professional audio and lighting" "Full edit, colour grade and subtitles"))
   (dict "name" "On-location live streaming" "tag" "Your event, live to the world" "inc" (slice "Live multi-camera switching" "Stream to YouTube, LinkedIn, Facebook, Instagram" "Remote guests joining live" "Full recording delivered after"))
 -}}
+{{- $gallery := slice
+  (dict "img" "ddx-panel-wide" "title" "DDX Conference panel" "where" "Radisson RED, Dubai Silicon Oasis" "wide" true)
+  (dict "img" "summit-camera" "title" "Summit panel coverage" "where" "Dubai")
+  (dict "img" "hayat-townhall" "title" "Hayat Biotech Town Hall" "where" "Abu Dhabi")
+  (dict "img" "ica-interview" "title" "48th ICA Conference" "where" "Conrad Dubai" "wide" true)
+  (dict "img" "ddx-panel-close" "title" "Close-ups of every speaker" "where" "DDX Conference")
+  (dict "img" "summit-room" "title" "The whole room in frame" "where" "Summit, Dubai")
+  (dict "img" "hayat-wall" "title" "Moments between sessions" "where" "Hayat Biotech, Abu Dhabi")
+-}}
 {{- $events := slice
   (dict "name" "AMWC Dubai" "where" "Grand Hyatt Dubai")
   (dict "name" "Dubai Derma — Belladama" "where" "Event film, podcast, reels and photography")
@@ -13,7 +22,7 @@
   (dict "name" "ICA Event 2025" "where" "Conrad Dubai")
   (dict "name" "Hayat Biotech" "where" "Anantara Santorini, Abu Dhabi")
   (dict "name" "Live multi-camera interview" "where" "Atlantis The Royal, Dubai")
-  (dict "name" "Live podcast at an event" "where" "Radisson RED, Dubai")
+  (dict "name" "DDX Conference panel" "where" "Radisson RED, Dubai Silicon Oasis")
   (dict "name" "Live giveaway stream" "where" "Instagram + Twitch, simultaneously")
 -}}
 <body class="pk-body">
@@ -29,6 +38,19 @@
       </div>
     </section>
 
+    <section class="vp-gallery" aria-label="Recent event work">
+      {{ range $gallery }}
+      <figure class="vp-shot{{ if .wide }} vp-shot--wide{{ end }}">
+        <img src="/img/production/{{ .img }}.jpg" alt="{{ .title }}, {{ .where }}, filmed by Birdcast" loading="lazy">
+        <figcaption><strong>{{ .title }}</strong><span>{{ .where }}</span></figcaption>
+      </figure>
+      {{ end }}
+    </section>
+
+    <section class="pk-hero pk-hero--sub">
+      <p class="pk-eyebrow">What we film</p>
+      <h2>From the stage to the product table</h2>
+    </section>
     <section class="pk-grid vp-grid" aria-label="What we film">
       {{ range $services }}
       <article class="pk-card">
