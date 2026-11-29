@@ -17,8 +17,8 @@
     </div>
 
     {{- $setShows := dict
-      "1" (slice (dict "img" "doctify-ciera" "name" "Doctify") (dict "img" "inversiones-dubai-ciera" "name" "Inversiones Dubai") (dict "img" "podjaoui-ciera" "name" "PodJaoui"))
-      "2" (slice (dict "img" "andreeas-lab-contemporary" "name" "Andreea's Lab") (dict "img" "couple-minutes-contemporary" "name" "Couple Minutes") (dict "img" "matias-cardozo-contemporary" "name" "Matias Cardozo"))
+      "1" (slice (dict "img" "doctify-ciera" "name" "Doctify" "more" (slice "doctify-ciera-2" "doctify-ciera-3")) (dict "img" "inversiones-dubai-ciera" "name" "Inversiones Dubai") (dict "img" "podjaoui-ciera" "name" "PodJaoui" "more" (slice "podjaoui-ciera-2" "podjaoui-ciera-3" "podjaoui-ciera-4" "podjaoui-ciera-5")))
+      "2" (slice (dict "img" "andreeas-lab-contemporary" "name" "Andreea's Lab") (dict "img" "couple-minutes-contemporary" "name" "Couple Minutes" "more" (slice "couple-minutes-contemporary-2" "couple-minutes-contemporary-3")) (dict "img" "matias-cardozo-contemporary" "name" "Matias Cardozo"))
       "3" (slice (dict "img" "mea-treasurers-tron" "name" "MEA Treasurers") (dict "img" "prakhar-gupta-tron" "name" "Prakhar Gupta") (dict "img" "estiven-lopez-tron" "name" "Estiven Lopez"))
     -}}
     <div class="set-show__grid">
@@ -39,6 +39,7 @@
               <img src="/img/shows/{{ .img }}.jpg" alt="{{ .name }}, filmed on the {{ $title }} set at Birdcast" loading="lazy">
               <figcaption>{{ .name }}</figcaption>
             </figure>
+            {{- $n := .name }}{{ range .more }}<span class="js-show-extra" hidden data-full="/img/shows/{{ . }}.jpg" data-caption="{{ $n }} · {{ $title }} set"></span>{{ end }}
             {{ end }}
           </div>
           <a class="set-show__cta" href="{{ index $d (printf "set_%s_booking_url" $i) }}" target="_blank" rel="noopener noreferrer">Book {{ $title }} <span>›</span></a>
@@ -155,7 +156,7 @@
   function stopAuto(){ if(timer){clearInterval(timer); timer=null;} }
   function startAuto(){ stopAuto(); if(list.length>1) timer=setInterval(function(){go(1)},4000); }
   function open(el){
-    list=Array.prototype.slice.call(el.closest('.set-show__thumbs').querySelectorAll('.js-show-zoom'));
+    list=Array.prototype.slice.call(el.closest('.set-show__thumbs').querySelectorAll('.js-show-zoom, .js-show-extra'));
     i=list.indexOf(el); show(); d.showModal(); startAuto();
   }
   document.querySelectorAll('.js-show-zoom').forEach(function(el){
