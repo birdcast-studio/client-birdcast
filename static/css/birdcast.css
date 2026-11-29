@@ -7362,3 +7362,5 @@ html.birdcasters-modal-open body {
 .hero__rating-stars { color: #FBBC04; letter-spacing: 2px; font-size: 16px; }
 .hero__rating-label { color: rgba(241,241,240,.82); font-weight: 600; }
 @media (max-width: 560px) { .hero__rating { font-size: 13px; gap: 7px; } .hero__rating-stars { font-size: 14px; letter-spacing: 1px; } }
+.hero__btn--outline { color: var(--bc-white); background: rgba(5,8,20,.35); border: 1px solid rgba(255,255,255,.55); }
+.hero__btn--outline:hover { border-color: #fff; background: rgba(255,255,255,.08); }
