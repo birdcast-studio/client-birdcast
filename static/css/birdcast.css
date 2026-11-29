@@ -7355,3 +7355,10 @@ html.birdcasters-modal-open body {
 .show-zoom img { width: 100%; border-radius: 16px; display: block; }
 .show-zoom p { color: #fff; text-align: center; font-weight: 700; margin: 12px 0 0; }
 .show-zoom__close { position: absolute; top: 10px; right: 10px; width: 40px; height: 40px; border-radius: 50%; border: 0; background: rgba(5,8,20,.75); color: #fff; font-size: 24px; cursor: pointer; }
+.hero__rating { display: inline-flex; align-items: center; gap: 9px; padding: 8px 16px 8px 10px; margin-bottom: 18px; border-radius: 999px; background: rgba(5,8,20,.55); border: 1px solid rgba(255,255,255,.18); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); color: #fff; text-decoration: none; font-size: 15px; line-height: 1; transition: border-color .2s; }
+.hero__rating:hover { border-color: rgba(255,255,255,.45); }
+.hero__rating-g { width: 20px; height: 20px; flex: none; }
+.hero__rating strong { font-weight: 800; font-size: 16px; }
+.hero__rating-stars { color: #FBBC04; letter-spacing: 2px; font-size: 16px; }
+.hero__rating-label { color: rgba(241,241,240,.82); font-weight: 600; }
+@media (max-width: 560px) { .hero__rating { font-size: 13px; gap: 7px; } .hero__rating-stars { font-size: 14px; letter-spacing: 1px; } }
