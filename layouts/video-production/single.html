@@ -16,12 +16,12 @@
   (dict "img" "hayat-wall" "title" "Moments between sessions" "where" "Hayat Biotech, Abu Dhabi")
 -}}
 {{- $events := slice
+  (dict "name" "Ambassador Tom Barrack & Mario Nawfal" "where" "Live multi-camera interview at Atlantis The Royal, crewed at last-minute notice" "feature" true)
   (dict "name" "AMWC Dubai" "where" "Grand Hyatt Dubai")
   (dict "name" "Dubai Derma — Belladama" "where" "Event film, podcast, reels and photography")
   (dict "name" "Global Environment Summit 2025" "where" "Ibis Al Barsha, Dubai")
   (dict "name" "ICA Event 2025" "where" "Conrad Dubai")
   (dict "name" "Hayat Biotech" "where" "Anantara Santorini, Abu Dhabi")
-  (dict "name" "Live multi-camera interview" "where" "Atlantis The Royal, Dubai")
   (dict "name" "DDX Conference panel" "where" "Radisson RED, Dubai Silicon Oasis")
   (dict "name" "Live giveaway stream" "where" "Instagram + Twitch, simultaneously")
 -}}
@@ -67,7 +67,7 @@
     </section>
     <section class="vp-events" aria-label="Events filmed by Birdcast">
       {{ range $events }}
-      <div class="vp-event"><strong>{{ .name }}</strong><span>{{ .where }}</span></div>
+      <div class="vp-event{{ if .feature }} vp-event--feature{{ end }}"><strong>{{ .name }}</strong><span>{{ .where }}</span></div>
       {{ end }}
     </section>
 

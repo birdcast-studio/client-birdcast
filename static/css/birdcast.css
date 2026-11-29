@@ -7328,3 +7328,6 @@ html.birdcasters-modal-open body {
 .vp-shot span { color: rgba(241,241,240,.75); font-size: 13px; }
 @media (max-width: 1000px) { .vp-gallery { grid-template-columns: 1fr 1fr; grid-auto-rows: 220px; } }
 @media (max-width: 560px) { .vp-gallery { grid-template-columns: 1fr; } .vp-shot--wide { grid-column: auto; } }
+.vp-event--feature { grid-column: span 2; border-color: var(--bc-blue-bright); background: rgba(24,100,214,.16); }
+.vp-event--feature strong { font-size: 18px; }
+@media (max-width: 560px) { .vp-event--feature { grid-column: auto; } }
