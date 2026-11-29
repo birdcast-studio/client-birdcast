@@ -3546,7 +3546,7 @@ body.set-modal-open {
   position: absolute;
   inset: 0;
   z-index: 0;
-  background: var(--birdcasters-image) center / cover no-repeat;
+  background: var(--birdcasters-image) var(--birdcasters-pos, center) / cover no-repeat;
   opacity: 1;
   transform: scale(1.015);
   filter: brightness(1.08) saturate(1.12) contrast(1.03);

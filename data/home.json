@@ -198,10 +198,11 @@
   "birdcasters_description": "Podcasts and interviews recorded on Birdcast sets.",
 
   "birdcasters_card_1_title": "Jason Derulo Interview",
-  "birdcasters_card_1_text": "Artist conversation filmed on Birdcast podcast sets.",
-  "birdcasters_card_1_image": "/img/birdcasters-creator.jpg",
+  "birdcasters_card_1_text": "Filmed and produced by Birdcast, with our founder on set.",
+  "birdcasters_card_1_image": "/img/birdcasters-jason-derulo.jpg",
+  "birdcasters_card_1_position": "center 12%",
   "birdcasters_card_1_video": "https://iframe.videodelivery.net/a957f5527050d94fb002da050818a465",
-  "birdcasters_card_1_alt": "Jason Derulo interview filmed at Birdcast",
+  "birdcasters_card_1_alt": "Jason Derulo with Birdcast founder Baligh Mhanna on set",
 
   "birdcasters_card_2_title": "Company Stories",
   "birdcasters_card_2_text": "Clear video content for teams and audiences.",

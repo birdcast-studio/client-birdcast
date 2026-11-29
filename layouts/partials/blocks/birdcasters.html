@@ -22,7 +22,7 @@
       <button
         class="birdcasters-card birdcasters-card--video"
         type="button"
-        style="--birdcasters-image: url('{{ $d.birdcasters_card_1_image }}');"
+        style="--birdcasters-image: url('{{ $d.birdcasters_card_1_image }}');{{ with $d.birdcasters_card_1_position }} --birdcasters-pos: {{ . }};{{ end }}"
         data-video="{{ $d.birdcasters_card_1_video }}"
         aria-label="Play {{ $d.birdcasters_card_1_title }}"
       >
