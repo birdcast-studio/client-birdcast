@@ -3,6 +3,8 @@
 {{- $book := "https://booking.birdcast.me" -}}
 {{- $map := "https://maps.app.goo.gl/sQDpoQH8JqqSR7aM9" -}}
 {{- $yes := "M20 6 9 17l-5-5" -}}
+{{- $waLive := "https://wa.me/971561886153?text=Hi%20Birdcast%2C%20I%27d%20like%20a%20live%20stream%20at%20my%20location.%20Date%3A%20%20Venue%3A%20%20Duration%3A%20%20Platforms%3A" -}}
+{{- $streamInc := slice "Live multi-camera mix on the ATEM Mini Extreme ISO G2" "Live stream to YouTube, LinkedIn, Facebook or your own RTMP link" "Remote guests joining live via Zoom" "Your logo and name titles on screen" "Full recording of the programme + every camera" -}}
 {{- $base := slice "3× 4K Blackmagic cameras" "Shure SM7B microphones" "Studio lighting" "Choice of set" "Technician on set" -}}
 {{- $packages := slice
   (dict "name" "Record" "id" "record" "price" "399" "featured" false "inc" $base)
@@ -30,6 +32,39 @@
       {{ end }}
     </section>
     <p class="pk-note">Prices exclude 5% VAT. Free cancellation or rescheduling up to 48 hours before your session.</p>
+
+    <section class="pk-hero pk-hero--sub" id="live-streaming">
+      <p class="pk-eyebrow">New</p>
+      <h2>Live streaming</h2>
+      <p class="pk-lead">Go live with a broadcast-style multi-camera show, in our studio or at your venue.</p>
+    </section>
+
+    <section class="pk-grid pk-grid--two" aria-label="Live streaming">
+      <article class="pk-card pk-card--featured">
+        <div class="pk-ribbon">In our studio</div>
+        <h2>Studio Live Stream</h2>
+        <p class="pk-tag">Live mix AED 550 + live stream AED 350</p>
+        <p class="pk-price">AED 900<span> / hour</span></p>
+        <ul>
+          {{ range $base }}<li class="yes">{{ . }}</li>{{ end }}
+          {{ range $streamInc }}<li class="yes">{{ . }}</li>{{ end }}
+        </ul>
+        <a class="pk-btn pk-btn--primary" href="{{ $book }}/?service=live-stream" target="_blank" rel="noopener">Book now</a>
+      </article>
+      <article class="pk-card">
+        <h2>On-Location Live Stream</h2>
+        <p class="pk-tag">At your office, hotel or event venue in Dubai</p>
+        <p class="pk-price">AED 1,850<span> / hour</span></p>
+        <ul>
+          <li class="yes">3× 4K Blackmagic cameras + crew on site</li>
+          <li class="yes">Wireless microphones and lighting</li>
+          {{ range $streamInc }}<li class="yes">{{ . }}</li>{{ end }}
+          <li class="yes">Set-up and connection test before you go live</li>
+        </ul>
+        <a class="pk-btn" href="{{ $waLive }}" target="_blank" rel="noopener">Request a date</a>
+      </article>
+    </section>
+    <p class="pk-note">Prices exclude 5% VAT. On-location streaming needs a wired internet connection at the venue (10 Mbps upload or more); we test it before the day. Outside Dubai quoted on request.</p>
 
     <section class="pk-location">
       <div>

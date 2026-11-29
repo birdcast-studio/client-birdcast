@@ -7299,3 +7299,8 @@ html.birdcasters-modal-open body {
 .wa-float:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(0,0,0,.45); }
 .wa-float__label { padding-right: 6px; }
 @media (max-width: 760px) { .wa-float { right: 14px; bottom: 14px; width: 58px; height: 58px; padding: 0; justify-content: center; } .wa-float__label { display: none; } }
+
+.pk-hero--sub { margin-top: 24px; }
+.pk-hero--sub h2 { font-size: clamp(28px, 4vw, 42px); line-height: 1.1; font-weight: 800; margin: 0 0 12px; color: var(--bc-white); }
+.pk-grid--two { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 840px; }
+@media (max-width: 1000px) { .pk-grid--two { grid-template-columns: 1fr; } }
