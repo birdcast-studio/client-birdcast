@@ -1,0 +1,64 @@
+{{ partial "core/head.html" . }}
+{{- $wa := "https://wa.me/971561886153?text=Hi%20Birdcast%2C%20I%27d%20like%20a%20quote%20for%20a%20video%20shoot.%20Type%20(event%20%2F%20product%20%2F%20corporate)%3A%20%20Date%3A%20%20Location%3A" -}}
+{{- $services := slice
+  (dict "name" "Event coverage" "tag" "Conferences, exhibitions, launches and gala nights" "inc" (slice "Multi-camera filming on the day" "Interviews with speakers and guests" "Same-week highlight film" "Reels cut for social media" "Event photography on request"))
+  (dict "name" "Product shoots" "tag" "Products filmed to sell, not just to show" "inc" (slice "Studio or on-location product filming" "Controlled lighting and close-up detail" "Hero video for ads and website" "Vertical cuts for Instagram and TikTok" "Product photography on request"))
+  (dict "name" "Corporate & brand films" "tag" "Company stories, launches and leadership messages" "inc" (slice "Concept and shot planning" "Filming at your office or our studio" "Professional audio and lighting" "Full edit, colour grade and subtitles"))
+  (dict "name" "On-location live streaming" "tag" "Your event, live to the world" "inc" (slice "Live multi-camera switching" "Stream to YouTube, LinkedIn, Facebook, Instagram" "Remote guests joining live" "Full recording delivered after"))
+-}}
+{{- $events := slice
+  (dict "name" "AMWC Dubai" "where" "Grand Hyatt Dubai")
+  (dict "name" "Dubai Derma — Belladama" "where" "Event film, podcast, reels and photography")
+  (dict "name" "Global Environment Summit 2025" "where" "Ibis Al Barsha, Dubai")
+  (dict "name" "ICA Event 2025" "where" "Conrad Dubai")
+  (dict "name" "Hayat Biotech" "where" "Anantara Santorini, Abu Dhabi")
+  (dict "name" "Live multi-camera interview" "where" "Atlantis The Royal, Dubai")
+  (dict "name" "Live podcast at an event" "where" "Radisson RED, Dubai")
+  (dict "name" "Live giveaway stream" "where" "Instagram + Twitch, simultaneously")
+-}}
+<body class="pk-body">
+  {{ partial "blocks/header.html" . }}
+  <main class="pk vp">
+    <section class="pk-hero vp-hero">
+      <p class="pk-eyebrow">Video Production</p>
+      <h1>Events &amp; product shoots, filmed to broadcast standard</h1>
+      <p class="pk-lead">We bring the cameras, audio, lighting and crew to your venue anywhere in Dubai, and a broadcast director runs every shoot.</p>
+      <div class="pk-actions vp-actions">
+        <a class="pk-btn pk-btn--primary" href="{{ $wa }}" target="_blank" rel="noopener">Get a quote</a>
+        <a class="pk-btn" href="/packages/#live-streaming">Live streaming prices</a>
+      </div>
+    </section>
+
+    <section class="pk-grid vp-grid" aria-label="What we film">
+      {{ range $services }}
+      <article class="pk-card">
+        <h2>{{ .name }}</h2>
+        <p class="pk-tag">{{ .tag }}</p>
+        <ul>{{ range .inc }}<li class="yes">{{ . }}</li>{{ end }}</ul>
+      </article>
+      {{ end }}
+    </section>
+
+    <section class="pk-hero pk-hero--sub">
+      <p class="pk-eyebrow">On location</p>
+      <h2>Events we've filmed</h2>
+    </section>
+    <section class="vp-events" aria-label="Events filmed by Birdcast">
+      {{ range $events }}
+      <div class="vp-event"><strong>{{ .name }}</strong><span>{{ .where }}</span></div>
+      {{ end }}
+    </section>
+
+    <section class="vp-crew">
+      <div>
+        <h2>One crew, everything included</h2>
+        <p>4K Blackmagic cameras, wireless microphones, audio mixing and lighting all come with us. No hiring extra suppliers, no surprises on the day.</p>
+        <p>Every shoot is directed by our founder, with 30 years in broadcast at BBC, CNN, Sky News Arabia and Sky Sports.</p>
+      </div>
+      <a class="pk-btn pk-btn--primary" href="{{ $wa }}" target="_blank" rel="noopener">Tell us about your shoot</a>
+    </section>
+  </main>
+  {{ partial "blocks/footer.html" . }}
+  {{ partial "core/scripts.html" . }}
+</body>
+</html>
