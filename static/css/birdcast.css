@@ -7364,3 +7364,10 @@ html.birdcasters-modal-open body {
 @media (max-width: 560px) { .hero__rating { font-size: 13px; gap: 7px; } .hero__rating-stars { font-size: 14px; letter-spacing: 1px; } }
 .hero__btn--outline { color: var(--bc-white); background: rgba(5,8,20,.35); border: 1px solid rgba(255,255,255,.55); }
 .hero__btn--outline:hover { border-color: #fff; background: rgba(255,255,255,.08); }
+.show-zoom__stage { position: relative; }
+.show-zoom__nav { position: absolute; top: 50%; transform: translateY(-50%); width: 46px; height: 46px; border-radius: 50%; border: 0; background: rgba(5,8,20,.7); color: #fff; font-size: 30px; line-height: 1; cursor: pointer; display: grid; place-items: center; padding-bottom: 4px; }
+.show-zoom__nav:hover { background: #0180D1; }
+.show-zoom__nav--prev { left: 12px; }
+.show-zoom__nav--next { right: 12px; }
+.show-zoom__count { color: rgba(241,241,240,.6); font-weight: 600; margin-left: 8px; }
+.show-zoom__close { z-index: 2; }
