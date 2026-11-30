@@ -88,25 +88,14 @@
         </div>
 
         <div class="site-footer__socials" aria-label="Social links">
-          <a href="{{ $d.footer_social_1_url }}" aria-label="{{ $d.footer_social_1_label }}" target="_blank" rel="noopener">
-            <img src="{{ $d.footer_social_1_icon }}" alt="">
-          </a>
-
-          <a href="{{ $d.footer_social_2_url }}" aria-label="{{ $d.footer_social_2_label }}" target="_blank" rel="noopener">
-            <img src="{{ $d.footer_social_2_icon }}" alt="">
-          </a>
-
-          <a href="{{ $d.footer_social_3_url }}" aria-label="{{ $d.footer_social_3_label }}" target="_blank" rel="noopener">
-            <img src="{{ $d.footer_social_3_icon }}" alt="">
-          </a>
-
-          <a href="{{ $d.footer_social_4_url }}" aria-label="{{ $d.footer_social_4_label }}" target="_blank" rel="noopener">
-            <img src="{{ $d.footer_social_4_icon }}" alt="">
-          </a>
-
-          <a href="{{ $d.footer_social_5_url }}" aria-label="{{ $d.footer_social_5_label }}" target="_blank" rel="noopener">
-            <img src="{{ $d.footer_social_5_icon }}" alt="">
-          </a>
+          {{ range $i := seq 1 5 }}
+            {{ $url := index $d (printf "footer_social_%d_url" $i) }}
+            {{ if and $url (ne $url "/") }}
+              <a href="{{ $url }}" aria-label="{{ index $d (printf "footer_social_%d_label" $i) }}" target="_blank" rel="noopener">
+                <img src="{{ index $d (printf "footer_social_%d_icon" $i) }}" alt="">
+              </a>
+            {{ end }}
+          {{ end }}
         </div>
       </div>
     </div>

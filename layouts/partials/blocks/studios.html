@@ -35,11 +35,11 @@
           <div class="set-show__label">Filmed on this set</div>
           <div class="set-show__thumbs">
             {{ range index $setShows $i }}
-            <figure class="js-show-zoom" data-full="/img/shows/{{ .img }}.jpg" data-caption="{{ .name }} · {{ $title }} set" tabindex="0" role="button" aria-label="Enlarge {{ .name }}">
-              <img src="/img/shows/{{ .img }}.jpg" alt="{{ .name }}, filmed on the {{ $title }} set at Birdcast" loading="lazy">
+            <figure class="js-show-zoom" data-full="/img/shows/{{ .img }}.webp" data-caption="{{ .name }} · {{ $title }} set" tabindex="0" role="button" aria-label="Enlarge {{ .name }}">
+              <img src="/img/shows/{{ .img }}.webp" alt="{{ .name }}, filmed on the {{ $title }} set at Birdcast" loading="lazy">
               <figcaption>{{ .name }}</figcaption>
             </figure>
-            {{- $n := .name }}{{ range .more }}<span class="js-show-extra" hidden data-full="/img/shows/{{ . }}.jpg" data-caption="{{ $n }} · {{ $title }} set"></span>{{ end }}
+            {{- $n := .name }}{{ range .more }}<span class="js-show-extra" hidden data-full="/img/shows/{{ . }}.webp" data-caption="{{ $n }} · {{ $title }} set"></span>{{ end }}
             {{ end }}
           </div>
           <a class="set-show__cta" href="{{ index $d (printf "set_%s_booking_url" $i) }}" target="_blank" rel="noopener noreferrer">Book {{ $title }} <span>›</span></a>

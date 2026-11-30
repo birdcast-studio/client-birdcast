@@ -46,7 +46,7 @@
     <section class="vp-gallery" aria-label="Recent event work">
       {{ range $gallery }}
       <figure class="vp-shot{{ if .wide }} vp-shot--wide{{ end }}">
-        <img src="/img/production/{{ .img }}.jpg"{{ with .pos }} style="object-position: {{ . }}"{{ end }} alt="{{ .title }}, {{ .where }}, filmed by Birdcast" loading="lazy">
+        <img src="/img/production/{{ .img }}.webp"{{ with .pos }} style="object-position: {{ . }}"{{ end }} alt="{{ .title }}, {{ .where }}, filmed by Birdcast" loading="lazy">
         <figcaption><strong>{{ .title }}</strong><span>{{ .where }}</span></figcaption>
       </figure>
       {{ end }}
