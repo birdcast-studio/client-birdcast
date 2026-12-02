@@ -2,6 +2,11 @@
 {{- $pixel := "" -}}
 <script async src="https://www.googletagmanager.com/gtag/js?id={{ $ga }}"></script>
 <script>
+  // Staff browsers (anyone who has opened the booking admin, or any page with ?internal=1) are excluded from GA.
+  if (location.search.indexOf('internal=1') > -1) {
+    document.cookie = 'bc_internal=1;domain=.birdcast.me;path=/;max-age=31536000;SameSite=Lax';
+  }
+  if (document.cookie.indexOf('bc_internal=1') > -1) { window['ga-disable-{{ $ga }}'] = true; }
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
