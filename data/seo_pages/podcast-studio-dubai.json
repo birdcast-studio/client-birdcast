@@ -56,16 +56,16 @@
     "key": "podcast-studio-dubai",
     "url": "/podcast-studio-dubai/",
     "slug": "podcast-studio-dubai",
-    "seo_title": "Podcast Studio in Dubai | Birdcast",
-    "seo_description": "Record a podcast, interview or founder conversation in Dubai with Birdcast’s professional studio, cameras, lighting and audio setup.",
-    "h1": "Podcast Studio in Dubai",
-    "subtitle": "Record your podcast, interview or founder conversation in a professional Dubai studio built for creators, companies, experts and business media.",
-    "primary_cta_label": "Book a Session",
-    "primary_cta_url": "https://booking.birdcast.me",
+    "seo_title": "Podcast Studio Hire & Rental in Dubai | From AED 350 | Birdcast",
+    "seo_description": "Hire a professional podcast studio in Dubai from AED 350/hour for your first session. Rent multi-camera video podcast sets with lighting, Shure mics and a technician. Book online.",
+    "h1": "Podcast Studio Hire in Dubai",
+    "subtitle": "Rent a broadcast-quality podcast studio in Dubai Investment Park by the hour. Three furnished sets, multi-camera video, professional sound and a technician on every session.",
+    "primary_cta_label": "Book the Studio",
+    "primary_cta_url": "https://booking.birdcast.me/?offer=first",
     "secondary_cta_label": "View Podcast Sets",
     "secondary_cta_url": "/#sets",
     "cta_type": "booking",
-    "intent": "Podcast studio Dubai",
+    "intent": "Podcast studio hire / rental Dubai",
     "audience_note": "For creators, founders, experts and companies that need a professional podcast recording space with video-ready production support.",
     "audiences": [
       {
@@ -94,6 +94,22 @@
     ],
     "faq": [
       {
+        "question": "How much does it cost to rent a podcast studio in Dubai?",
+        "answer": "Birdcast podcast studio hire starts at AED 399 per hour for a multi-camera video and audio recording with a technician, or AED 350 for the first hour of your first booking. Packages with live camera cutting (AED 550/hour) and full editing (AED 800/hour) are also available. Prices exclude 5% VAT."
+      },
+      {
+        "question": "Can I hire a podcast studio in Dubai by the hour?",
+        "answer": "Yes. Sessions are booked by the hour online at booking.birdcast.me, with start times on the hour or half hour between 9am and 9pm."
+      },
+      {
+        "question": "What is included when I rent the studio?",
+        "answer": "Every session includes the studio set of your choice, multi-camera video, professional microphones, broadcast lighting and a technician who runs the recording, so you can focus on the conversation."
+      },
+      {
+        "question": "Where is the podcast studio located?",
+        "answer": "Birdcast is in Dubai Investment Park, Arenco Building 4, Office 611."
+      },
+      {
         "question": "Can I record a video podcast at Birdcast?",
         "answer": "Yes. Birdcast supports podcast recording with cameras, lighting, microphones and a professional studio environment."
       },
@@ -108,10 +124,6 @@
       {
         "question": "Can a podcast session also create clips?",
         "answer": "Yes. If planned before the session, podcast recordings can often be repurposed into short clips for social platforms."
-      },
-      {
-        "question": "Which Dubai locations are available?",
-        "answer": "Birdcast has a professional studio located in Dubai Investment Park."
       }
     ],
     "related": [
@@ -123,10 +135,35 @@
     "process_title": "From podcast idea to recorded episode",
     "process_description": "A podcast session is smoother when the topic, guests and intended content outputs are clear before you arrive.",
     "hero_features": [
-      "Dubai podcast studio hire",
-      "Multi-camera podcast setup",
-      "Guest-ready recording space",
-      "Fast delivery through Google Drive"
+      "Podcast studio hire by the hour",
+      "Multi-camera video included",
+      "Technician on every session",
+      "First session from AED 350"
+    ],
+    "pricing_title": "Podcast studio rental prices",
+    "pricing_text": "Hourly rates for studio hire in Dubai. New customers get a lower price on the first hour of their first booking. Prices exclude 5% VAT.",
+    "pricing": [
+      {
+        "name": "Studio Recording",
+        "price": "AED 399",
+        "first": "AED 350",
+        "note": "Multi-camera video and audio recording with a technician. Raw files delivered.",
+        "url": "https://booking.birdcast.me/?offer=first&service=record"
+      },
+      {
+        "name": "Record + Live Camera Cut",
+        "price": "AED 550",
+        "first": "AED 480",
+        "note": "Cameras switched live while you record, so you leave with a cut video on the day.",
+        "url": "https://booking.birdcast.me/?offer=first&service=live-cut"
+      },
+      {
+        "name": "Record + Full Edit",
+        "price": "AED 800",
+        "first": "AED 700",
+        "note": "Recording plus full post-production by our editors.",
+        "url": "https://booking.birdcast.me/?offer=first&service=edit"
+      }
     ]
   }
 }

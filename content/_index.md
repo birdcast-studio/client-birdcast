@@ -1,6 +1,6 @@
 ---
-seo_description: "Broadcast-quality podcast studio in Dubai Investment Park. 4K multi-camera video podcasts, live camera cut, editing and video production. Book online."
-seo_title: "Podcast Studio Dubai | Video Podcast & Production | Birdcast"
+seo_description: "Podcast studio hire in Dubai Investment Park from AED 350. Multi-camera video podcasts, live camera cut, editing and video production. Book online."
+seo_title: "Podcast Studio Dubai | Hire from AED 350 | Birdcast"
 title: "Birdcast Podcast Studio Dubai"
 description: "Professional podcast studios and video production in Dubai for founders, brands, creators and corporate teams."
 ---

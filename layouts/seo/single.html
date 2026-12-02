@@ -57,6 +57,26 @@
       </div>
     </section>
 
+    {{ with $p.pricing }}
+    <section class="seo-pricing" id="prices">
+      <div class="seo-pricing__inner">
+        <h2>{{ $p.pricing_title }}</h2>
+        <p class="seo-pricing__intro">{{ $p.pricing_text }}</p>
+        <div class="seo-pricing__grid">
+          {{ range . }}
+            <article class="seo-pricing__card">
+              <h3>{{ .name }}</h3>
+              <p class="seo-pricing__price">{{ .price }}<span> / hour</span></p>
+              {{ with .first }}<p class="seo-pricing__first">First session: <strong>{{ . }}</strong></p>{{ end }}
+              <p class="seo-pricing__note">{{ .note }}</p>
+              <a class="seo-pricing__cta" href="{{ .url }}" target="_blank" rel="noopener noreferrer">Book this session</a>
+            </article>
+          {{ end }}
+        </div>
+      </div>
+    </section>
+    {{ end }}
+
     <section class="seo-section seo-section--light">
       <div class="seo-section__inner">
         <div class="seo-section__head">

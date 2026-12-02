@@ -7392,3 +7392,19 @@ html.birdcasters-modal-open body {
   .first-offer__headline strong { font-size: 26px; }
   .first-offer__cta { text-align: center; }
 }
+
+/* SEO page price table */
+.seo-pricing { padding: 72px 0; background: var(--bc-dark); color: var(--bc-white); }
+.seo-pricing__inner { width: var(--bc-container); max-width: 1400px; margin: 0 auto; }
+.seo-pricing h2 { font-size: 36px; font-weight: 800; margin: 0 0 10px; }
+.seo-pricing__intro { color: var(--bc-muted-light); margin: 0 0 32px; max-width: 760px; line-height: 1.6; }
+.seo-pricing__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.seo-pricing__card { background: rgba(255,255,255,.04); border: 1px solid var(--bc-line-light); border-radius: 24px; padding: 28px 24px; display: flex; flex-direction: column; }
+.seo-pricing__card h3 { margin: 0 0 12px; font-size: 20px; font-weight: 800; }
+.seo-pricing__price { margin: 0; font-size: 32px; font-weight: 800; }
+.seo-pricing__price span { font-size: 15px; font-weight: 500; color: var(--bc-muted-light); }
+.seo-pricing__first { margin: 6px 0 0; color: #4ade80; font-weight: 600; }
+.seo-pricing__note { margin: 14px 0 22px; color: var(--bc-muted-light); line-height: 1.55; flex: 1; }
+.seo-pricing__cta { display: inline-block; text-align: center; padding: 14px 22px; border-radius: 999px; background: linear-gradient(110deg, var(--bc-cta-gradient-start), var(--bc-cta-gradient-end)); color: var(--bc-white); font-weight: 700; text-decoration: none; }
+@media (max-width: 1100px) { .seo-pricing__inner { width: calc(100% - 48px); } }
+@media (max-width: 860px) { .seo-pricing__grid { grid-template-columns: 1fr; } .seo-pricing h2 { font-size: 28px; } .seo-pricing__inner { width: calc(100% - 32px); } }

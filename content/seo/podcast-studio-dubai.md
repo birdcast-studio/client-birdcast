@@ -1,9 +1,9 @@
 ---
-title: "Podcast Studio in Dubai"
+title: "Podcast Studio Hire in Dubai"
 url: "/podcast-studio-dubai/"
 type: "seo"
 page_key: "podcast-studio-dubai"
-seo_title: "Podcast Studio in Dubai | Birdcast"
-seo_description: "Record your podcast, interview or founder conversation in a professional podcast studio in Dubai with cameras, lighting, audio and production support."
+seo_title: "Podcast Studio Hire & Rental in Dubai | From AED 350 | Birdcast"
+seo_description: "Hire a professional podcast studio in Dubai from AED 350/hour for your first session. Rent multi-camera video podcast sets with lighting, Shure mics and a technician. Book online."
 draft: false
 ---

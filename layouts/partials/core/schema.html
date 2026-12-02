@@ -61,3 +61,11 @@
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "FAQPage" "mainEntity" $qs | jsonify | safeJS }}</script>
 {{- end }}
 {{- end }}
+{{- with .Params.page_key }}
+{{- $sp := index site.Data.seo_pages . }}
+{{- with $sp.page.faq }}
+{{- $qs := slice -}}
+{{- range . }}{{ $qs = $qs | append (dict "@type" "Question" "name" .question "acceptedAnswer" (dict "@type" "Answer" "text" .answer)) }}{{ end -}}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@type" "FAQPage" "mainEntity" $qs | jsonify | safeJS }}</script>
+{{- end }}
+{{- end }}
