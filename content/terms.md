@@ -22,16 +22,16 @@ Birdcast Entertainment Services LLC is a professional podcast studio and video p
 ## 3. Pricing and Payment
 
 - All prices are listed in UAE Dirhams (AED) and are inclusive of 5% VAT unless otherwise stated
-- Payment is required at the time of booking unless alternative arrangements have been agreed in writing
+- Studio sessions are secured with a 50% deposit at the time of booking; the balance is payable at the studio on the day of the session. Bundles are paid in full at purchase, unless alternative arrangements have been agreed in writing
 - Birdcast accepts payment via credit card, debit card and other methods displayed at the time of checkout
 - Bundle packages must be used within 12 months of the purchase date unless otherwise agreed
 - Prices are subject to change without notice. Any changes will not affect confirmed bookings
 
 ## 4. Cancellation and Rescheduling
 
-- **More than 48 hours before your session:** free cancellation with a full refund, or free rescheduling subject to availability
-- **Between 24 and 48 hours before your session:** a 50% charge applies to cancellations. Alternatively, you may reschedule once free of charge
-- **Less than 24 hours before your session, or a no-show:** the full session fee is charged
+- **More than 48 hours before your session:** free cancellation with your deposit refunded in full, or free rescheduling subject to availability
+- **Between 24 and 48 hours before your session:** the deposit is non-refundable if you cancel. Alternatively, you may reschedule once free of charge
+- **Less than 24 hours before your session, or a no-show:** the deposit is non-refundable
 - Birdcast reserves the right to reschedule your session due to unforeseen circumstances. In such cases you will be offered an alternative date or a full refund
 
 ## 5. Studio Sessions
