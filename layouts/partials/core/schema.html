@@ -25,7 +25,7 @@
   "aggregateRating" (dict
     "@type" "AggregateRating"
     "ratingValue" ($d.reviews_rating | default "5.0")
-    "reviewCount" (index (split ($d.reviews_rating_label | default "65") " ") 0)
+    "reviewCount" ($d.reviews_count | default (index (split ($d.reviews_rating_label | default "65") " ") 0))
     "bestRating" "5")
   "founder" (dict "@type" "Person" "name" "Baligh Mhanna")
   "hasMap" "https://maps.app.goo.gl/sQDpoQH8JqqSR7aM9"

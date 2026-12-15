@@ -7443,6 +7443,7 @@ html.birdcasters-modal-open body {
 .reviews__title { margin: 8px 0 0; font-size: clamp(28px, 3.4vw, 42px); font-weight: 800; letter-spacing: -.02em; }
 .reviews__all { color: var(--bc-blue-bright); font-weight: 700; text-decoration: none; }
 .reviews__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.reviews__widget { min-height: 280px; }
 .review { margin: 0; padding: 26px 24px; border-radius: var(--bc-radius-md); background: rgba(255,255,255,.05); border: 1px solid var(--bc-line-light); display: flex; flex-direction: column; }
 .review__stars { color: #FBBC04; font-size: 18px; letter-spacing: 2px; }
 .review blockquote { margin: 14px 0 18px; font-size: 15.5px; line-height: 1.55; color: rgba(255,255,255,.9); flex: 1; }
