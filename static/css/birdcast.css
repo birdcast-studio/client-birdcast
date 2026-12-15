@@ -7468,3 +7468,22 @@ html.birdcasters-modal-open body {
 /* when a card has a features list, let the list (not the note) take the spare space */
 .seo-pricing__note:has(+ .seo-pricing__features) { flex: 0 0 auto; margin-bottom: 0; }
 .seo-pricing__features { flex: 1; align-content: start; }
+
+/* Hero: Reels Packages CTA */
+.hero__btn--reels {
+  gap: 10px;
+  color: #fff;
+  background: linear-gradient(90deg, #c2577f 0%, #6a3fc9 100%);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 16px 36px rgba(150, 70, 190, 0.28);
+}
+.hero__btn-tag {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #6a3fc9;
+}
