@@ -7465,3 +7465,6 @@ html.birdcasters-modal-open body {
 .seo-pricing__features li { padding-left: 24px; position: relative; opacity: .9; }
 .seo-pricing__features li::before { content: "✓"; position: absolute; left: 0; color: #4ade80; font-weight: 700; }
 .seo-pricing__terms { margin-top: 22px; font-size: 14px; font-style: italic; opacity: .7; }
+/* when a card has a features list, let the list (not the note) take the spare space */
+.seo-pricing__note:has(+ .seo-pricing__features) { flex: 0 0 auto; margin-bottom: 0; }
+.seo-pricing__features { flex: 1; align-content: start; }

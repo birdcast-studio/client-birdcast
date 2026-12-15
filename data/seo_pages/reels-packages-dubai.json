@@ -71,7 +71,7 @@
     "intro": [
       "Posting consistently on Instagram, TikTok, YouTube Shorts and LinkedIn needs a steady supply of good video. Birdcast's reels packages give you 10 finished reels from a single 2-hour shoot in our Dubai Investment Park studio, so you can stay active without filming every week.",
       "You are not left alone in front of the camera. An experienced television director coaches you through every take, helping with delivery, pacing and energy, while a teleprompter keeps your lines on track and a technician runs the cameras, sound and lighting.",
-      "Choose Basic Edit for clean, ready-to-post reels, or Full Edit for an advanced edit. Both packages include the same studio session and director support."
+      "Choose Basic Edit for clean, ready-to-post reels, or Full Edit for an advanced edit with visual effects, sound effects and B-roll. Both packages include the same studio session and director support."
     ],
     "pricing_title": "Reels package prices",
     "pricing_text": "One price per package, covering the shoot and all 10 reels. Prices exclude 5% VAT.",
@@ -96,13 +96,15 @@
         "name": "Full Edit Package",
         "price": "AED 3,500",
         "unit": "/ package",
-        "note": "10 reels with an advanced edit.",
+        "note": "10 reels with an advanced edit, including visual effects, sound effects and B-roll.",
         "features": [
           "2-hour studio shoot",
           "Teleprompter",
           "Technician support",
           "Experienced TV director coaching you while filming",
-          "10 advanced edit reels"
+          "10 advanced edit reels",
+          "Visual effects with sound effects (SFX)",
+          "B-roll"
         ],
         "cta_label": "Book on WhatsApp",
         "url": "https://wa.me/971561886153?text=Hi%20Birdcast%2C%20I%27m%20interested%20in%20the%20Reels%20Packages"
@@ -140,7 +142,7 @@
       },
       {
         "question": "What is the difference between Basic Edit and Full Edit?",
-        "answer": "Both packages include the same 2-hour studio shoot, teleprompter, technician and director coaching. Basic Edit delivers 10 reels with a basic edit, and Full Edit delivers 10 reels with an advanced edit. Message us on WhatsApp to see examples of each."
+        "answer": "Both packages include the same 2-hour studio shoot, teleprompter, technician and director coaching. Basic Edit delivers 10 reels with a basic edit. Full Edit delivers 10 reels with an advanced edit, adding visual effects with sound effects (SFX) and B-roll. Message us on WhatsApp to see examples of each."
       },
       {
         "question": "Do I need experience in front of the camera?",
@@ -168,6 +170,24 @@
       "2-hour studio shoot",
       "TV director coaching you on camera",
       "Teleprompter and technician included"
+    ],
+    "process_steps": [
+      {
+        "title": "Choose your package",
+        "text": "Message us on WhatsApp to choose Basic Edit or Full Edit and book your studio session."
+      },
+      {
+        "title": "Plan your reels",
+        "text": "Agree the 10 reel topics and key lines, ready to load into the teleprompter."
+      },
+      {
+        "title": "Film with a director",
+        "text": "Record all 10 reels in a 2-hour session, coached on camera by an experienced TV director."
+      },
+      {
+        "title": "Receive your reels",
+        "text": "Get 10 edited reels, ready to post on Instagram, TikTok, YouTube Shorts and LinkedIn."
+      }
     ]
   }
 }

@@ -161,7 +161,7 @@
         </div>
 
         <div class="seo-process">
-          {{ range $i, $step := $defaults.shared_process }}
+          {{ range $i, $step := ($p.process_steps | default $defaults.shared_process) }}
             <article class="seo-process__step">
               <span>{{ printf "%02d" (add $i 1) }}</span>
               <h3>{{ $step.title }}</h3>
