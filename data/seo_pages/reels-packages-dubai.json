@@ -81,13 +81,14 @@
         "name": "Basic Edit Package",
         "price": "AED 2,500",
         "unit": "/ package",
-        "note": "10 reels with a basic edit, ready to post.",
+        "note": "10 reels with a basic edit and subtitles, ready to post.",
         "features": [
           "2-hour studio shoot",
           "Teleprompter",
           "Technician support",
           "Experienced TV director coaching you while filming",
-          "10 basic edit reels"
+          "10 basic edit reels",
+          "Subtitles"
         ],
         "cta_label": "Book on WhatsApp",
         "url": "https://wa.me/971561886153?text=Hi%20Birdcast%2C%20I%27m%20interested%20in%20the%20Reels%20Packages"
@@ -96,13 +97,14 @@
         "name": "Full Edit Package",
         "price": "AED 3,500",
         "unit": "/ package",
-        "note": "10 reels with an advanced edit, including visual effects, sound effects and B-roll.",
+        "note": "10 reels with an advanced edit, including subtitles, visual effects, sound effects and B-roll.",
         "features": [
           "2-hour studio shoot",
           "Teleprompter",
           "Technician support",
           "Experienced TV director coaching you while filming",
           "10 advanced edit reels",
+          "Subtitles",
           "Visual effects with sound effects (SFX)",
           "B-roll"
         ],
@@ -138,11 +140,11 @@
     "faq": [
       {
         "question": "How much do reels packages cost in Dubai?",
-        "answer": "Birdcast reels packages cost AED 2,500 for the Basic Edit Package and AED 3,500 for the Full Edit Package. Both include a 2-hour studio shoot, a teleprompter, technician support, an experienced TV director coaching you while filming, and 10 edited reels. Prices exclude 5% VAT."
+        "answer": "Birdcast reels packages cost AED 2,500 for the Basic Edit Package and AED 3,500 for the Full Edit Package. Both include a 2-hour studio shoot, a teleprompter, technician support, an experienced TV director coaching you while filming, and 10 edited reels with subtitles. Prices exclude 5% VAT."
       },
       {
         "question": "What is the difference between Basic Edit and Full Edit?",
-        "answer": "Both packages include the same 2-hour studio shoot, teleprompter, technician and director coaching. Basic Edit delivers 10 reels with a basic edit. Full Edit delivers 10 reels with an advanced edit, adding visual effects with sound effects (SFX) and B-roll. Message us on WhatsApp to see examples of each."
+        "answer": "Both packages include the same 2-hour studio shoot, teleprompter, technician, director coaching and subtitles. Basic Edit delivers 10 reels with a basic edit. Full Edit delivers 10 reels with an advanced edit, adding visual effects with sound effects (SFX) and B-roll. Message us on WhatsApp to see examples of each."
       },
       {
         "question": "Do I need experience in front of the camera?",
@@ -186,7 +188,7 @@
       },
       {
         "title": "Receive your reels",
-        "text": "Get 10 edited reels, ready to post on Instagram, TikTok, YouTube Shorts and LinkedIn."
+        "text": "Get 10 edited reels with subtitles, ready to post on Instagram, TikTok, YouTube Shorts and LinkedIn."
       }
     ]
   }
