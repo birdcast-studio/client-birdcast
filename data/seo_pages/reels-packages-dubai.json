@@ -1,0 +1,173 @@
+{
+  "defaults": {
+    "brand": "Birdcast",
+    "city": "Dubai",
+    "booking_url": "https://booking.birdcast.me",
+    "whatsapp_url": "https://wa.me/971561886153",
+    "hero_eyebrow": "Birdcast Dubai",
+    "final_cta_title": "Ready to create professional content in Dubai?",
+    "final_cta_text": "Tell us what you want to record and the Birdcast team will guide you to the right studio, format and production setup.",
+    "final_cta_booking_label": "Book a Session",
+    "final_cta_whatsapp_label": "Talk on WhatsApp",
+    "global_trust_points": [
+      "Professional Dubai podcast studios",
+      "Multi-camera recording setup",
+      "Broadcast-level production experience",
+      "Fast delivery through Google Drive"
+    ],
+    "shared_process": [
+      {
+        "title": "Choose the session",
+        "text": "Book a standard podcast slot or message first if you need a custom setup, guests or extra content."
+      },
+      {
+        "title": "Plan the episode",
+        "text": "Confirm the topic, speakers, set preference, conversation flow and whether you need video clips."
+      },
+      {
+        "title": "Record in studio",
+        "text": "Capture the podcast with professional microphones, cameras, lighting and studio support."
+      },
+      {
+        "title": "Receive files",
+        "text": "Get your recording prepared for editing, publishing, repurposing or review."
+      }
+    ],
+    "shared_why": [
+      {
+        "title": "Studio quality",
+        "text": "Record in a professional environment built for podcasts, interviews, social content and business media."
+      },
+      {
+        "title": "Broadcast experience",
+        "text": "Birdcast is led by people with serious broadcast and media production experience."
+      },
+      {
+        "title": "Clear production flow",
+        "text": "From planning to recording and delivery, the process is structured and easy to follow."
+      },
+      {
+        "title": "Dubai location",
+        "text": "Use Birdcast studio setups in Dubai Investment Park for your shoot."
+      }
+    ]
+  },
+  "page": {
+    "key": "reels-packages-dubai",
+    "url": "/reels-packages-dubai/",
+    "slug": "reels-packages-dubai",
+    "seo_title": "Reels Packages Dubai | 10 Edited Reels from AED 2,500 | Birdcast",
+    "seo_description": "Film 10 reels in one 2-hour studio session in Dubai, coached by an experienced TV director. Teleprompter and technician included. Basic Edit AED 2,500, Full Edit AED 3,500.",
+    "h1": "Reels Packages in Dubai",
+    "subtitle": "Film 10 reels in a single 2-hour studio session, coached on camera by an experienced television director, with a teleprompter and technician included. Choose a basic or advanced edit.",
+    "primary_cta_label": "Book on WhatsApp",
+    "primary_cta_url": "https://wa.me/971561886153?text=Hi%20Birdcast%2C%20I%27m%20interested%20in%20the%20Reels%20Packages",
+    "secondary_cta_label": "See the packages",
+    "secondary_cta_url": "#prices",
+    "cta_type": "whatsapp",
+    "intent": "Reels packages Dubai",
+    "audience_note": "For founders, experts, coaches and brands who want weeks of polished short-form content from a single studio session.",
+    "intro_title": "Weeks of reels from one studio session",
+    "intro": [
+      "Posting consistently on Instagram, TikTok, YouTube Shorts and LinkedIn needs a steady supply of good video. Birdcast's reels packages give you 10 finished reels from a single 2-hour shoot in our Dubai Investment Park studio, so you can stay active without filming every week.",
+      "You are not left alone in front of the camera. An experienced television director coaches you through every take, helping with delivery, pacing and energy, while a teleprompter keeps your lines on track and a technician runs the cameras, sound and lighting.",
+      "Choose Basic Edit for clean, ready-to-post reels, or Full Edit for an advanced edit. Both packages include the same studio session and director support."
+    ],
+    "pricing_title": "Reels package prices",
+    "pricing_text": "One price per package, covering the shoot and all 10 reels. Prices exclude 5% VAT.",
+    "pricing_terms": "*Terms: reels packages must be completed within 45 days of purchase.",
+    "pricing": [
+      {
+        "name": "Basic Edit Package",
+        "price": "AED 2,500",
+        "unit": "/ package",
+        "note": "10 reels with a basic edit, ready to post.",
+        "features": [
+          "2-hour studio shoot",
+          "Teleprompter",
+          "Technician support",
+          "Experienced TV director coaching you while filming",
+          "10 basic edit reels"
+        ],
+        "cta_label": "Book on WhatsApp",
+        "url": "https://wa.me/971561886153?text=Hi%20Birdcast%2C%20I%27m%20interested%20in%20the%20Reels%20Packages"
+      },
+      {
+        "name": "Full Edit Package",
+        "price": "AED 3,500",
+        "unit": "/ package",
+        "note": "10 reels with an advanced edit.",
+        "features": [
+          "2-hour studio shoot",
+          "Teleprompter",
+          "Technician support",
+          "Experienced TV director coaching you while filming",
+          "10 advanced edit reels"
+        ],
+        "cta_label": "Book on WhatsApp",
+        "url": "https://wa.me/971561886153?text=Hi%20Birdcast%2C%20I%27m%20interested%20in%20the%20Reels%20Packages"
+      }
+    ],
+    "audiences": [
+      {
+        "title": "Founders",
+        "text": "Share your story, opinions and company updates in short videos that build trust."
+      },
+      {
+        "title": "Experts and coaches",
+        "text": "Turn your knowledge into tips and explainers your audience can watch in under a minute."
+      },
+      {
+        "title": "Brands",
+        "text": "Keep social channels active with a batch of on-brand videos filmed in one go."
+      },
+      {
+        "title": "Personal brands",
+        "text": "Grow on Instagram, TikTok and LinkedIn with professional-looking reels."
+      }
+    ],
+    "record_formats": [
+      "Talking-head reels",
+      "Tips and how-to clips",
+      "Opinion and thought-leadership shorts",
+      "Product and service explainers",
+      "LinkedIn and YouTube Shorts videos"
+    ],
+    "faq": [
+      {
+        "question": "How much do reels packages cost in Dubai?",
+        "answer": "Birdcast reels packages cost AED 2,500 for the Basic Edit Package and AED 3,500 for the Full Edit Package. Both include a 2-hour studio shoot, a teleprompter, technician support, an experienced TV director coaching you while filming, and 10 edited reels. Prices exclude 5% VAT."
+      },
+      {
+        "question": "What is the difference between Basic Edit and Full Edit?",
+        "answer": "Both packages include the same 2-hour studio shoot, teleprompter, technician and director coaching. Basic Edit delivers 10 reels with a basic edit, and Full Edit delivers 10 reels with an advanced edit. Message us on WhatsApp to see examples of each."
+      },
+      {
+        "question": "Do I need experience in front of the camera?",
+        "answer": "No. An experienced television director coaches you while you film, and the teleprompter means you don't need to memorise a script."
+      },
+      {
+        "question": "How long do I have to use my package?",
+        "answer": "Reels packages must be completed within 45 days of purchase."
+      },
+      {
+        "question": "How do I book a reels package?",
+        "answer": "Message the Birdcast team on WhatsApp and we will confirm your package, plan your reel topics and book your studio session."
+      }
+    ],
+    "related": [
+      "short-form-content-studio-dubai",
+      "linkedin-video-recording-dubai",
+      "youtube-video-studio-dubai",
+      "content-studio-for-founders-dubai"
+    ],
+    "process_title": "From reel ideas to 10 finished videos",
+    "process_description": "Reels work best when the topics and key lines are planned before the shoot, so you can record them all in one focused session.",
+    "hero_features": [
+      "10 edited reels per package",
+      "2-hour studio shoot",
+      "TV director coaching you on camera",
+      "Teleprompter and technician included"
+    ]
+  }
+}

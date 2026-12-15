@@ -78,13 +78,15 @@
           {{ range . }}
             <article class="seo-pricing__card">
               <h3>{{ .name }}</h3>
-              <p class="seo-pricing__price">{{ .price }}<span> / hour</span></p>
+              <p class="seo-pricing__price">{{ .price }}<span> {{ .unit | default "/ hour" }}</span></p>
               {{ with .first }}<p class="seo-pricing__first">First session: <strong>{{ . }}</strong></p>{{ end }}
               <p class="seo-pricing__note">{{ .note }}</p>
-              <a class="seo-pricing__cta" href="{{ .url }}" target="_blank" rel="noopener noreferrer">Book this session</a>
+              {{ with .features }}<ul class="seo-pricing__features">{{ range . }}<li>{{ . }}</li>{{ end }}</ul>{{ end }}
+              <a class="seo-pricing__cta" href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .cta_label | default "Book this session" }}</a>
             </article>
           {{ end }}
         </div>
+        {{ with $p.pricing_terms }}<p class="seo-pricing__terms">{{ . }}</p>{{ end }}
       </div>
     </section>
     {{ end }}
