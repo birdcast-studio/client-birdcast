@@ -98,6 +98,14 @@
         "answer": "Birdcast podcast studio hire starts at AED 399 per hour for a multi-camera video and audio recording with a technician, or AED 350 for the first hour of your first booking. Packages with live camera cutting (AED 550/hour) and full editing (AED 800/hour) are also available. Prices exclude 5% VAT."
       },
       {
+        "question": "What is the cheapest way to record a podcast in a Dubai studio?",
+        "answer": "The Studio Recording session is the lowest-cost option: AED 399 per hour, or AED 350 for the first hour of your first booking. It includes multi-camera video, professional microphones, lighting and a technician, and you receive the raw files to edit yourself. Prices exclude 5% VAT."
+      },
+      {
+        "question": "Is studio hire different from podcast production?",
+        "answer": "Studio hire means you book the space, equipment and technician, and handle the content yourself. If you want Birdcast to switch the cameras live or fully edit your episode, choose Record + Live Camera Cut or Record + Full Edit, or message the team for a complete production package."
+      },
+      {
         "question": "Can I hire a podcast studio in Dubai by the hour?",
         "answer": "Yes. Sessions are booked by the hour online at booking.birdcast.me, with start times on the hour or half hour between 9am and 9pm."
       },
@@ -164,6 +172,12 @@
         "note": "Recording plus full post-production by our editors.",
         "url": "https://booking.birdcast.me/?offer=first&service=edit"
       }
+    ],
+    "intro_title": "A podcast studio in Dubai run by broadcast professionals",
+    "intro": [
+      "Birdcast is a podcast studio in Dubai Investment Park for people who want their show to look and sound broadcast-ready from the first episode. You hire the studio by the hour, choose a set, and a technician runs the cameras, sound and lighting while you focus on the conversation.",
+      "The studio is led by founder Baligh Mhanna, who has around 30 years of broadcast experience with the BBC, CNN, Sky News Arabia and Sky Sports. That experience shapes every session: clean audio, well-lit multi-camera video, and files delivered ready to edit or publish.",
+      "Podcast studio rental starts at AED 350 for the first hour of your first booking, then AED 399 per hour. If you want to leave with a finished video, add a live camera cut or full editing. Every price is listed below, so you know the cost before you book."
     ]
   }
 }

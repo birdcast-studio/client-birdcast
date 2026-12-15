@@ -56,12 +56,12 @@
     "key": "video-podcast-studio-dubai",
     "url": "/video-podcast-studio-dubai/",
     "slug": "video-podcast-studio-dubai",
-    "seo_title": "Video Podcast Studio in Dubai | Birdcast",
-    "seo_description": "Create a video podcast in Dubai with Birdcast’s cameras, microphones, lighting, podcast sets and production support.",
+    "seo_title": "Video Podcast Studio Dubai | Multi-Camera from AED 350 | Birdcast",
+    "seo_description": "Record a multi-camera video podcast in Dubai with broadcast lighting, Shure mics and a technician. Live camera cutting and full editing available. First session from AED 350.",
     "h1": "Video Podcast Studio in Dubai",
-    "subtitle": "Create a polished video podcast with multi-camera recording, professional audio, studio lighting and a team that understands content flow.",
+    "subtitle": "Record a multi-camera video podcast in Dubai Investment Park, with broadcast lighting, professional sound and a technician on every session. Leave with the raw files, a live-cut episode or a fully edited show.",
     "primary_cta_label": "Book a Session",
-    "primary_cta_url": "https://booking.birdcast.me",
+    "primary_cta_url": "https://booking.birdcast.me/?offer=first",
     "secondary_cta_label": "View Podcast Sets",
     "secondary_cta_url": "/#sets",
     "cta_type": "booking",
@@ -94,6 +94,14 @@
     ],
     "faq": [
       {
+        "question": "How much does a video podcast studio cost in Dubai?",
+        "answer": "Video podcast recording at Birdcast starts at AED 399 per hour with multi-camera video, professional audio and a technician, or AED 350 for the first hour of your first booking. A live camera cut is AED 550 per hour and recording with full editing is AED 800 per hour. Prices exclude 5% VAT."
+      },
+      {
+        "question": "What do I get after a video podcast session?",
+        "answer": "It depends on the option you book: the raw camera and audio files (Studio Recording), an episode cut live during the session (Record + Live Camera Cut), or a fully edited episode (Record + Full Edit). Files are delivered through Google Drive."
+      },
+      {
         "question": "What makes a video podcast different?",
         "answer": "A video podcast is recorded with cameras as well as microphones, so the content can be used on YouTube, LinkedIn, websites and social platforms."
       },
@@ -123,10 +131,41 @@
     "process_title": "From conversation plan to video podcast episode",
     "process_description": "Video podcasts need both strong conversation flow and a visual setup that works across YouTube, LinkedIn and social clips.",
     "hero_features": [
-      "Video podcast recording",
-      "Multi-camera conversation setup",
-      "Guest and host-friendly studio",
-      "Full episodes and clips"
+      "Multi-camera video podcast recording",
+      "Live camera cut on the day",
+      "Full editing available",
+      "First session from AED 350"
+    ],
+    "intro_title": "Video podcasts that look like a broadcast show",
+    "intro": [
+      "A video podcast is judged on screen first. Viewers decide within seconds whether a show looks professional, so lighting, camera angles and sound matter as much as the conversation. Birdcast's video podcast studio in Dubai is set up for exactly that, with multiple cameras on the host and guests, broadcast lighting and Shure microphones on every session.",
+      "You can record and take the raw camera files away, have our technician switch the cameras live so you leave with a cut episode on the day, or hand everything to our editors for a finished show. Episodes are made for YouTube, LinkedIn and Spotify video, and can be cut into reels and shorts for social media.",
+      "The studio is run by a team with decades of broadcast television experience, so a video podcast here follows the same workflow as a TV interview: planned, lit and recorded properly the first time."
+    ],
+    "pricing_title": "Video podcast studio prices",
+    "pricing_text": "Hourly rates for video podcast recording in Dubai. New customers get a lower price on the first hour of their first booking. Prices exclude 5% VAT.",
+    "pricing": [
+      {
+        "name": "Studio Recording",
+        "price": "AED 399",
+        "first": "AED 350",
+        "note": "Multi-camera video and audio recording with a technician. Raw files delivered.",
+        "url": "https://booking.birdcast.me/?offer=first&service=record"
+      },
+      {
+        "name": "Record + Live Camera Cut",
+        "price": "AED 550",
+        "first": "AED 480",
+        "note": "Cameras switched live while you record, so you leave with a cut video on the day.",
+        "url": "https://booking.birdcast.me/?offer=first&service=live-cut"
+      },
+      {
+        "name": "Record + Full Edit",
+        "price": "AED 800",
+        "first": "AED 700",
+        "note": "Recording plus full post-production by our editors.",
+        "url": "https://booking.birdcast.me/?offer=first&service=edit"
+      }
     ]
   }
 }

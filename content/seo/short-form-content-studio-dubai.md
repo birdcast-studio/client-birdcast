@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-15
 title: "Short Form Content Studio in Dubai"
 url: "/short-form-content-studio-dubai/"
 type: "seo"

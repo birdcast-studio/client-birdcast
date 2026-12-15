@@ -7450,3 +7450,12 @@ html.birdcasters-modal-open body {
 .review figcaption { font-size: 14px; font-weight: 700; color: var(--bc-muted-light); }
 @media (max-width: 1100px) { .reviews { width: calc(100% - 48px); } .reviews__grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .reviews { width: calc(100% - 32px); margin: 48px auto; } .reviews__grid { grid-template-columns: 1fr; gap: 12px; } .review { padding: 20px; } }
+
+/* Services explore links + SEO intro/related (Dec 2026) */
+.services__explore { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 32px; font-size: 15px; }
+.services__explore span { opacity: .7; }
+.services__explore a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.services__explore a:hover { opacity: .8; }
+.seo-intro .seo-section__head { max-width: 820px; }
+.seo-intro .seo-section__head p + p { margin-top: 14px; }
+.seo-related-services .seo-related-card strong { display: block; margin-bottom: 8px; }

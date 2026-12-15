@@ -57,6 +57,18 @@
       </div>
     </section>
 
+    {{ with $p.intro }}
+    <section class="seo-section seo-section--light seo-intro">
+      <div class="seo-section__inner">
+        <div class="seo-section__head">
+          <div class="seo-section__eyebrow">{{ $p.intent }}</div>
+          <h2>{{ $p.intro_title }}</h2>
+          {{ range . }}<p>{{ . }}</p>{{ end }}
+        </div>
+      </div>
+    </section>
+    {{ end }}
+
     {{ with $p.pricing }}
     <section class="seo-pricing" id="prices">
       <div class="seo-pricing__inner">
@@ -181,6 +193,27 @@
         </div>
       </div>
     </section>
+
+    {{ with $p.related }}
+    <section class="seo-section seo-section--light seo-related-services">
+      <div class="seo-section__inner">
+        <div class="seo-section__head">
+          <div class="seo-section__eyebrow">Related services</div>
+          <h2>More Birdcast studio services in Dubai</h2>
+        </div>
+        <div class="seo-related-grid">
+          {{ range . }}
+            {{ with index $.Site.Data.seo_pages . }}
+            <a class="seo-related-card" href="{{ .page.url }}">
+              <strong>{{ .page.h1 }}</strong>
+              <em>Learn more ›</em>
+            </a>
+            {{ end }}
+          {{ end }}
+        </div>
+      </div>
+    </section>
+    {{ end }}
 
     <section class="seo-section seo-section--related">
       <div class="seo-section__inner">

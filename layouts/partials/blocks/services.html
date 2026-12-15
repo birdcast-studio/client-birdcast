@@ -170,5 +170,12 @@
         </a>
       </article>
     </div>
+
+    {{ with $d.services_explore_links }}
+    <nav class="services__explore" aria-label="Studio services">
+      <span>{{ $d.services_explore_label }}</span>
+      {{ range . }}<a href="{{ .url }}">{{ .label }}</a>{{ end }}
+    </nav>
+    {{ end }}
   </div>
 </section>

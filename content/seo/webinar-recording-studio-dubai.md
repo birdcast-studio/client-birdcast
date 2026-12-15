@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-15
 title: "Webinar Recording Studio in Dubai"
 url: "/webinar-recording-studio-dubai/"
 type: "seo"

@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-15
 title: "Training Video Recording in Dubai"
 url: "/training-video-recording-dubai/"
 type: "seo"

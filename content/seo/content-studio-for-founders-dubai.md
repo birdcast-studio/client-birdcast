@@ -1,4 +1,5 @@
 ---
+lastmod: 2026-12-15
 title: "Content Studio for Founders in Dubai"
 url: "/content-studio-for-founders-dubai/"
 type: "seo"
