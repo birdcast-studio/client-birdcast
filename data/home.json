@@ -261,13 +261,8 @@
   "review_4_name": "Juliette Nicholls",
   "review_4_meta": "Google Review",
 
-  "trusted_title": "Trusted by brands",
-  "trusted_brand_1": "Neutrogena",
-  "trusted_brand_2": "acer",
-  "trusted_brand_3": "gambit.",
-  "trusted_brand_4": "PicPax",
-  "trusted_brand_5": "DELL",
-  "trusted_brand_6": "Johnson & Johnson",
+  "trusted_title": "Trusted by leading brands and healthcare providers",
+  "trusted_brands": ["Emirates Development Bank", "Danone", "Doctify", "Mediclinic", "Plan Your Baby", "Johnson & Johnson", "Neutrogena", "Dell", "Acer"],
 
   "process_eyebrow": "How it works",
   "process_title": "A Clear Process From Idea to Delivery",
