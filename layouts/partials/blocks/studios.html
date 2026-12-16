@@ -22,7 +22,7 @@
       "3" (slice (dict "img" "isellevo-tron" "name" "iSellEvo" "more" (slice "isellevo-tron-2" "isellevo-tron-3")) (dict "img" "football-transit-tron" "name" "The Football Transit" "more" (slice "football-transit-tron-2" "football-transit-tron-3")) (dict "img" "daniels-real-estate-tron" "name" "Daniel's Real Estate" "more" (slice "daniels-real-estate-tron-2" "daniels-real-estate-tron-3")))
     -}}
     <div class="set-show__grid">
-      {{ range $i := slice "1" "2" "3" }}
+      {{ range $i := slice "1" "3" "2" }}
       {{- $title := index $d (printf "set_%s_title" $i) -}}
       <article class="set-show" id="set-{{ lower $title }}">
         <div class="set-show__cover">
