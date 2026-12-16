@@ -14,3 +14,67 @@
   </div>
   <p class="first-offer__terms">First hour of your first booking. Prices exclude 5% VAT. Not combinable with other offers.</p>
 </section>
+
+<script>
+(function () {
+  var box = document.querySelector('.first-offer');
+  if (!box || !window.requestAnimationFrame) return;
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+  var S = 1.6;                 // magnification
+  var lens = document.createElement('div');
+  lens.className = 'first-offer__lens';
+  lens.setAttribute('aria-hidden', 'true');
+  var view = document.createElement('div');
+  view.className = 'first-offer first-offer--zoom';
+  view.innerHTML = box.innerHTML;
+  view.querySelectorAll('a').forEach(function (a) { a.setAttribute('tabindex', '-1'); });
+  lens.appendChild(view);
+  var handle = document.createElement('span');
+  handle.className = 'first-offer__handle';
+  handle.setAttribute('aria-hidden', 'true');
+  box.appendChild(lens);
+  box.appendChild(handle);
+
+  var playing = false, timer = null;
+
+  function run() {
+    if (playing) return;
+    playing = true;
+    var W = box.offsetWidth, H = box.offsetHeight;
+    var d = Math.round(Math.min(H * 0.85, W * 0.5, 230));
+    var r = d / 2;
+    lens.style.width = lens.style.height = d + 'px';
+    view.style.width = W + 'px';
+    view.style.height = H + 'px';
+    var dur = 4200, t0 = null;
+    box.classList.add('is-magnifying');
+
+    function frame(ts) {
+      if (!t0) t0 = ts;
+      var k = Math.min((ts - t0) / dur, 1);
+      var e = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;   // ease in-out
+      var cx = -r + e * (W + 2 * r);
+      var cy = H * (0.38 + 0.24 * Math.sin(e * Math.PI));
+      lens.style.transform = 'translate(' + (cx - r) + 'px,' + (cy - r) + 'px)';
+      var ri = r - 4; // inside the 4px rim
+      view.style.transform = 'translate(' + (ri - cx * S) + 'px,' + (ri - cy * S) + 'px) scale(' + S + ')';
+      var hx = cx + r * 0.707, hy = cy + r * 0.707;
+      handle.style.transform = 'translate(' + hx + 'px,' + hy + 'px) rotate(45deg)';
+      if (k < 1) requestAnimationFrame(frame);
+      else { playing = false; box.classList.remove('is-magnifying'); }
+    }
+    requestAnimationFrame(frame);
+  }
+
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (en) {
+      if (en.isIntersecting) {
+        setTimeout(run, 600);
+        if (!timer) timer = setInterval(run, 9000);
+      } else if (timer) { clearInterval(timer); timer = null; }
+    });
+  }, { threshold: 0.6 });
+  io.observe(box);
+})();
+</script>
