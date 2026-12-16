@@ -7399,9 +7399,13 @@ html.birdcasters-modal-open body {
 .included__title { margin: 10px 0 12px; font-size: clamp(30px, 4vw, 48px); line-height: 1.08; font-weight: 800; letter-spacing: -.02em; }
 .included__lead { margin: 0; font-size: 18px; line-height: 1.5; color: var(--bc-muted-light); }
 .included__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-.included__item { color: var(--bc-text); padding: 28px 26px; border-radius: var(--bc-radius-md); background: var(--bc-white); border: 1px solid var(--bc-line-dark); }
-.included__item svg { width: 40px; height: 40px; fill: none; stroke: var(--bc-blue); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
-.included__item h3 { margin: 16px 0 6px; font-size: 20px; font-weight: 800; line-height: 1.25; }
+.included__item { color: var(--bc-text); padding: 0; overflow: hidden; display: flex; flex-direction: column; border-radius: var(--bc-radius-md); background: var(--bc-white); border: 1px solid var(--bc-line-dark); }
+.included__photo { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .5s ease; }
+.included__item:hover .included__photo { transform: scale(1.04); }
+.included__body { position: relative; padding: 0 26px 26px; }
+.included__body svg { display: block; margin-top: -24px; padding: 9px; box-sizing: content-box; background: var(--bc-white); border-radius: 14px; box-shadow: 0 6px 16px rgba(0,0,0,.12); }
+.included__item svg { width: 30px; height: 30px; fill: none; stroke: var(--bc-blue); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.included__item h3 { margin: 12px 0 6px; font-size: 20px; font-weight: 800; line-height: 1.25; }
 .included__item p { margin: 0; font-size: 15px; line-height: 1.5; color: var(--bc-muted-dark); }
 .included__foot { margin-top: 28px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
 .included__note { margin: 0; font-size: 15px; color: var(--bc-muted-light); }
@@ -7412,8 +7416,9 @@ html.birdcasters-modal-open body {
 @media (max-width: 640px) {
   .included { width: calc(100% - 32px); margin: 48px auto; }
   .included__grid { grid-template-columns: 1fr 1fr; gap: 12px; }
-  .included__item { padding: 18px 16px; }
-  .included__item svg { width: 32px; height: 32px; }
+  .included__body { padding: 0 14px 16px; }
+  .included__item svg { width: 24px; height: 24px; }
+  .included__body svg { margin-top: -20px; padding: 7px; }
   .included__item h3 { font-size: 16px; margin-top: 12px; }
   .included__item p { font-size: 13.5px; }
   .included__ctas { width: 100%; flex-direction: column; align-items: stretch; gap: 14px; text-align: center; }
