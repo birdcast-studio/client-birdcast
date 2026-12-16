@@ -7402,6 +7402,11 @@ html.birdcasters-modal-open body {
 .included__item { color: var(--bc-text); padding: 0; overflow: hidden; display: flex; flex-direction: column; border-radius: var(--bc-radius-md); background: var(--bc-white); border: 1px solid var(--bc-line-dark); }
 .included__photo { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; transition: transform .5s ease; }
 .included__item:hover .included__photo { transform: scale(1.04); }
+.included__photo--fade { position: relative; overflow: hidden; }
+.included__photo--fade img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.included__photo--fade img + img { animation: included-fade 9s ease-in-out infinite; }
+@keyframes included-fade { 0%, 40% { opacity: 0; } 50%, 90% { opacity: 1; } 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .included__photo--fade img + img { animation: none; opacity: 0; } }
 .included__body { position: relative; padding: 0 26px 26px; }
 .included__body svg { display: block; margin-top: -24px; padding: 9px; box-sizing: content-box; background: var(--bc-white); border-radius: 14px; box-shadow: 0 6px 16px rgba(0,0,0,.12); }
 .included__item svg { width: 30px; height: 30px; fill: none; stroke: var(--bc-blue); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
