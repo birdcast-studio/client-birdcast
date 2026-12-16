@@ -8,7 +8,9 @@
 
     <ul class="trusted__logos" aria-label="Clients">
       {{ range $d.trusted_brands }}
-      <li class="trusted__logo">{{ . }}</li>
+      <li class="trusted__logo">
+        <img src="{{ .logo }}" alt="{{ .name }} logo" style="--logo-h: {{ .height }}px" loading="lazy" decoding="async">
+      </li>
       {{ end }}
     </ul>
   </div>
