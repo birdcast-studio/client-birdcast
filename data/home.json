@@ -262,7 +262,7 @@
   "review_4_meta": "Google Review",
 
   "trusted_title": "Trusted by leading brands and healthcare providers",
-  "trusted_brands": [{"name": "Emirates Development Bank", "logo": "/img/clients/emirates-development-bank.png", "height": 64}, {"name": "Doctify", "logo": "/img/clients/doctify.png", "height": 34}, {"name": "Mediclinic", "logo": "/img/clients/mediclinic.png", "height": 52}, {"name": "Plan Your Baby", "logo": "/img/clients/plan-your-baby.png", "height": 40}, {"name": "Kenvue", "logo": "/img/clients/kenvue.png", "height": 32}, {"name": "Johnson's", "logo": "/img/clients/johnsons.png", "height": 40}, {"name": "Neutrogena", "logo": "/img/clients/neutrogena.png", "height": 28}, {"name": "Dell", "logo": "/img/clients/dell.svg", "height": 40}, {"name": "Acer", "logo": "/img/clients/acer.svg", "height": 22}],
+  "trusted_brands": [{"name": "Emirates Development Bank", "logo": "/img/clients/emirates-development-bank.png", "height": 64}, {"name": "Doctify", "logo": "/img/clients/doctify.png", "height": 34}, {"name": "Mediclinic", "logo": "/img/clients/mediclinic.png", "height": 52}, {"name": "Plan Your Baby", "logo": "/img/clients/plan-your-baby.png", "height": 40}, {"name": "Belladama Aesthetic", "logo": "/img/clients/belladama.png", "height": 44}, {"name": "Kenvue", "logo": "/img/clients/kenvue.png", "height": 32}, {"name": "Johnson's", "logo": "/img/clients/johnsons.png", "height": 40}, {"name": "Neutrogena", "logo": "/img/clients/neutrogena.png", "height": 28}, {"name": "Dell", "logo": "/img/clients/dell.svg", "height": 40}, {"name": "Acer", "logo": "/img/clients/acer.svg", "height": 22}],
 
   "process_eyebrow": "How it works",
   "process_title": "A Clear Process From Idea to Delivery",
