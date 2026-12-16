@@ -7407,6 +7407,13 @@ html.birdcasters-modal-open body {
 .included__photo--fade img + img { animation: included-fade 9s ease-in-out infinite; }
 .included__photo--raw { display: flex; align-items: center; justify-content: center; background: radial-gradient(circle at 30% 20%, #1f6fd1 0%, #0b2b66 45%, #060b1a 100%); }
 .included__photo--raw span { font-size: clamp(40px, 7vw, 112px); font-weight: 900; letter-spacing: .08em; line-height: 1; color: #fff; text-shadow: 0 0 30px rgba(57,146,206,.75); }
+.included__photo--fade3 { position: relative; overflow: hidden; }
+.included__photo--fade3 img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; animation: included-fade3 13.5s ease-in-out infinite; }
+.included__photo--fade3 img:nth-child(1) { animation-delay: 0s; }
+.included__photo--fade3 img:nth-child(2) { animation-delay: 4.5s; }
+.included__photo--fade3 img:nth-child(3) { animation-delay: 9s; }
+@keyframes included-fade3 { 0% { opacity: 0; } 6%, 33% { opacity: 1; } 40%, 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .included__photo--fade3 img { animation: none; } .included__photo--fade3 img:first-child { opacity: 1; } }
 @keyframes included-fade { 0%, 40% { opacity: 0; } 50%, 90% { opacity: 1; } 100% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { .included__photo--fade img + img { animation: none; opacity: 0; } }
 .included__body { position: relative; padding: 0 26px 26px; }
