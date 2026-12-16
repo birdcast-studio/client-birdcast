@@ -3,7 +3,7 @@
   "logo_src": "/img/header-logo.png",
   "logo_alt": "Birdcast",
 
-  "booking_system_url": "https://booking.birdcast.me",
+  "booking_system_url": "https://booking.birdcast.me/?offer=first",
   "whatsapp_url": "https://wa.me/971561886153",
 
   "header_menu_item_1_label": "Studios",
@@ -17,14 +17,14 @@
 "header_menu_item_5_label": "Contact Us",
 "header_menu_item_5_url": "#contact",
 "header_cta_label": "Book Now",
-"header_cta_url": "https://booking.birdcast.me",
+"header_cta_url": "https://booking.birdcast.me/?offer=first",
 
   "hero_eyebrow": "Professional. Creative. Impactful.",
   "hero_title": "Premium Podcast studio & video production",
   "hero_title_accent": "in Dubai",
   "hero_description": "Podcast, social media content, and branded production built with experience, creative direction and broadcast level execution.",
   "hero_cta_primary_label": "Book a Session",
-  "hero_cta_primary_url": "https://booking.birdcast.me",
+  "hero_cta_primary_url": "https://booking.birdcast.me/?offer=first",
   "hero_cta_secondary_label": "Start a Project",
   "hero_cta_secondary_url": "#production",
   "hero_cta_reels_label": "Reels Packages",
@@ -79,7 +79,7 @@
   "set_1_image_1": "/img/sets/set-ciera-1.webp",
   "set_1_image_2": "/img/sets/set-ciera-2.webp",
   "set_1_image_3": "/img/sets/set-ciera-3.webp",
-  "set_1_booking_url": "https://booking.birdcast.me/?studio=ciera",
+  "set_1_booking_url": "https://booking.birdcast.me/?offer=first&studio=ciera",
 
   "set_2_tag": "Minimal",
   "set_2_title": "Contemporary",
@@ -89,7 +89,7 @@
   "set_2_image_1": "/img/sets/set-contemporary-1.webp",
   "set_2_image_2": "/img/sets/set-contemporary-2.webp",
   "set_2_image_3": "/img/sets/set-contemporary-3.webp",
-  "set_2_booking_url": "https://booking.birdcast.me/?studio=contemporary",
+  "set_2_booking_url": "https://booking.birdcast.me/?offer=first&studio=contemporary",
 
   "set_3_tag": "Cinematic",
   "set_3_title": "Tron",
@@ -99,7 +99,7 @@
   "set_3_image_1": "/img/sets/set-tron-1.webp",
   "set_3_image_2": "/img/sets/set-tron-2.webp",
   "set_3_image_3": "/img/sets/set-tron-3.webp",
-  "set_3_booking_url": "https://booking.birdcast.me/?studio=tron",
+  "set_3_booking_url": "https://booking.birdcast.me/?offer=first&studio=tron",
 "services_eyebrow": "What we create",
 "services_title": "Services Built Around Your Content",
 "services_description": "From one studio session to a full monthly content system, Birdcast brings strategy, production and editing into one clear process.",
@@ -107,7 +107,7 @@
 "service_1_title": "Podcast Studio Hire",
 "service_1_description": "Record your podcast, interview or panel session in a professional Dubai studio.",
 "service_1_cta_label": "Explore",
-"service_1_cta_url": "https://booking.birdcast.me",
+"service_1_cta_url": "https://booking.birdcast.me/?offer=first",
 
 "service_2_title": "Reels Packages",
 "service_2_description": "Film 10 reels in one 2-hour session, coached on camera by a TV director, with teleprompter and technician included. From AED 2,500.",
@@ -184,7 +184,7 @@
   "studio_2_image": "/img/studio-dip.webp",
   "studio_2_alt": "Birdcast podcast studio in Dubai Investment Park",
   "studio_2_cta_label": "Book This Studio",
-  "studio_2_cta_url": "https://booking.birdcast.me",
+  "studio_2_cta_url": "https://booking.birdcast.me/?offer=first",
   "studio_2_details_label": "View Details",
   "studio_2_details_title": "DIP studio details",
   "studio_2_details_text": "A production-friendly studio for podcasts, social clips, branded content and team shoots.",
@@ -295,7 +295,7 @@
 
   "booking_title": "Ready to get started?",
   "booking_cta_label": "Check availability",
-  "booking_cta_url": "https://booking.birdcast.me",
+  "booking_cta_url": "https://booking.birdcast.me/?offer=first",
   "booking_image": "/img/booking-banner.webp",
   "booking_image_alt": "Birdcast studio set prepared for podcast recording",
 
@@ -367,7 +367,7 @@
   "footer_description": "Book a podcast studio session or speak to us about your next production in Dubai.",
 
   "footer_cta_primary_label": "Book Now",
-  "footer_cta_primary_url": "https://booking.birdcast.me",
+  "footer_cta_primary_url": "https://booking.birdcast.me/?offer=first",
   "footer_cta_secondary_label": "WhatsApp",
   "footer_cta_secondary_url": "https://wa.me/971561886153",
 
@@ -381,7 +381,7 @@
   "footer_service_4_label": "Social Content",
   "footer_service_4_url": "/short-form-content-studio-dubai/",
   "footer_service_5_label": "Event Coverage",
-  "footer_service_5_url": "https://booking.birdcast.me",
+  "footer_service_5_url": "https://booking.birdcast.me/?offer=first",
 
   "footer_contact_title": "Contact",
   "footer_phone": "+971 56 188 6153",
@@ -419,5 +419,5 @@
   "footer_terms_label": "Terms & Conditions",
   "footer_terms_url": "/terms/",
   "footer_booking_label": "Booking",
-  "footer_booking_url": "https://booking.birdcast.me"
+  "footer_booking_url": "https://booking.birdcast.me/?offer=first"
 }

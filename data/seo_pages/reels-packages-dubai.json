@@ -2,7 +2,7 @@
   "defaults": {
     "brand": "Birdcast",
     "city": "Dubai",
-    "booking_url": "https://booking.birdcast.me",
+    "booking_url": "https://booking.birdcast.me/?offer=first",
     "whatsapp_url": "https://wa.me/971561886153",
     "hero_eyebrow": "Birdcast Dubai",
     "final_cta_title": "Ready to create professional content in Dubai?",
@@ -60,11 +60,11 @@
     "seo_description": "Film 10 reels in one 2-hour studio session in Dubai, coached by an experienced TV director. Teleprompter and technician included. Basic Edit AED 2,500, Full Edit AED 3,500.",
     "h1": "Reels Packages in Dubai",
     "subtitle": "Film 10 reels in a single 2-hour studio session, coached on camera by an experienced television director, with a teleprompter and technician included. Choose a basic or advanced edit.",
-    "primary_cta_label": "Book on WhatsApp",
-    "primary_cta_url": "https://wa.me/971561886153?text=Hi%20Birdcast%2C%20I%27m%20interested%20in%20the%20Reels%20Packages",
-    "secondary_cta_label": "See the packages",
-    "secondary_cta_url": "#prices",
-    "cta_type": "whatsapp",
+    "primary_cta_label": "Book your reels session",
+    "primary_cta_url": "#prices",
+    "secondary_cta_label": "Chat on WhatsApp",
+    "secondary_cta_url": "https://wa.me/971561886153?text=Hi%20Birdcast%2C%20I%27m%20interested%20in%20the%20Reels%20Packages",
+    "cta_type": "booking",
     "intent": "Reels packages Dubai",
     "audience_note": "For founders, experts, coaches and brands who want weeks of polished short-form content from a single studio session.",
     "intro_title": "Weeks of reels from one studio session",
@@ -92,8 +92,8 @@
           "Multiple backgrounds, with LED lighting in any colour to match your brand",
           "Free parking"
         ],
-        "cta_label": "Book on WhatsApp",
-        "url": "https://wa.me/971561886153?text=Hi%20Birdcast%2C%20I%27m%20interested%20in%20the%20Reels%20Packages"
+        "cta_label": "Book Basic Edit",
+        "url": "https://booking.birdcast.me/?offer=first&service=reels-basic"
       },
       {
         "name": "Full Edit Package",
@@ -112,8 +112,8 @@
           "Multiple backgrounds, with LED lighting in any colour to match your brand",
           "Free parking"
         ],
-        "cta_label": "Book on WhatsApp",
-        "url": "https://wa.me/971561886153?text=Hi%20Birdcast%2C%20I%27m%20interested%20in%20the%20Reels%20Packages"
+        "cta_label": "Book Full Edit",
+        "url": "https://booking.birdcast.me/?offer=first&service=reels-full"
       }
     ],
     "audiences": [
@@ -160,7 +160,7 @@
       },
       {
         "question": "How do I book a reels package?",
-        "answer": "Message the Birdcast team on WhatsApp and we will confirm your package, plan your reel topics and book your studio session."
+        "answer": "Choose Basic Edit or Full Edit above and book online: pick your date and time, choose your set and pay a 50% deposit, with the balance due at the studio. If you have questions first, message the Birdcast team on WhatsApp."
       }
     ],
     "related": [
@@ -179,8 +179,8 @@
     ],
     "process_steps": [
       {
-        "title": "Choose your package",
-        "text": "Message us on WhatsApp to choose Basic Edit or Full Edit and book your studio session."
+        "title": "Book your package",
+        "text": "Choose Basic Edit or Full Edit, pick a date and time online and pay a 50% deposit to secure your session."
       },
       {
         "title": "Plan your reels",
