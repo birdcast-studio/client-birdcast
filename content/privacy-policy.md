@@ -14,7 +14,8 @@ By using our website or booking a session with us, you agree to the terms of thi
 **Birdcast Entertainment Services LLC**  
 **DIP Studio:** Dubai Investment Park 1, Arenco Building 4, Level 6, Office 611, Dubai, UAE  
 **Email:** [hi@birdcast.me](mailto:hi@birdcast.me)  
-**Phone:** [+971 56 188 6153](tel:+971561886153)
+**Phone:** [+971 4 885 2699](tel:+97148852699)  
+**WhatsApp:** [+971 56 188 6153](https://wa.me/971561886153)
 
 ## 2. Information We Collect
 
@@ -105,5 +106,6 @@ We may update this Privacy Policy from time to time. The current version will al
 For any privacy-related questions or to exercise your rights, contact us at:
 
 - **Email:** [hi@birdcast.me](mailto:hi@birdcast.me)  
-- **Phone:** [+971 56 188 6153](tel:+971561886153)  
+- **Phone:** [+971 4 885 2699](tel:+97148852699)  
+- **WhatsApp:** [+971 56 188 6153](https://wa.me/971561886153)  
 - **Address:** Dubai Investment Park 1, Arenco Building 4, Level 6, Office 611, Dubai, UAE

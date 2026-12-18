@@ -37,12 +37,16 @@
           <div class="location-card__meta">
             <span>{{ $d.location_2_hours }}</span>
 
+            {{ with $d.location_2_landline }}
+            <a href="{{ $d.location_2_landline_url | safeURL }}">{{ . }}</a>
+            {{ end }}
+
             <a
               href="https://wa.me/971561886153"
               target="_blank"
               rel="noopener noreferrer"
             >
-              {{ $d.location_2_phone }}
+              {{ $d.location_2_phone }} (WhatsApp)
             </a>
           </div>
 

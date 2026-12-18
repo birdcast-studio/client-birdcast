@@ -56,13 +56,19 @@
       <div class="site-footer__contact">
         <h3>{{ $d.footer_contact_title }}</h3>
 
+        {{ with $d.footer_landline }}
+        <a class="site-footer__contact-link" href="{{ $d.footer_landline_url | safeURL }}">
+          {{ . }}
+        </a>
+        {{ end }}
+
         <a
           class="site-footer__contact-link"
           href="https://wa.me/971561886153"
           target="_blank"
           rel="noopener noreferrer"
         >
-          {{ $d.footer_phone }}
+          {{ $d.footer_phone }} (WhatsApp)
         </a>
 
         <a class="site-footer__contact-link" href="{{ $d.footer_email_url }}">

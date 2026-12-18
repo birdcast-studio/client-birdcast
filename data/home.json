@@ -350,6 +350,8 @@
 "location_2_address": "Dubai Investment Park 1 - Arenco Building 4, Level 6, Office 611, Dubai.",
 "location_2_hours": "Open daily, 9AM–10PM",
 "location_2_phone": "+971 56 188 6153",
+"location_2_landline": "+971 4 885 2699",
+"location_2_landline_url": "tel:+97148852699",
 "location_2_map_embed": "https://www.google.com/maps?q=Dubai%20Investment%20Park%201%20Arenco%20Building%204%20Level%206%20Office%20611%20Dubai&output=embed",
 "location_2_map_url": "https://maps.app.goo.gl/sQDpoQH8JqqSR7aM9",
 
@@ -379,6 +381,8 @@
   "footer_service_5_url": "https://booking.birdcast.me/?offer=first",
 
   "footer_contact_title": "Contact",
+  "footer_landline": "+971 4 885 2699",
+  "footer_landline_url": "tel:+97148852699",
   "footer_phone": "+971 56 188 6153",
   "footer_phone_url": "tel:+971561886153",
   "footer_email": "hi@birdcast.me",
