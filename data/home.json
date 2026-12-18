@@ -354,6 +354,8 @@
 "location_2_landline_url": "tel:+97148852699",
 "location_2_map_embed": "https://www.google.com/maps?q=Dubai%20Investment%20Park%201%20Arenco%20Building%204%20Level%206%20Office%20611%20Dubai&output=embed",
 "location_2_map_url": "https://maps.app.goo.gl/sQDpoQH8JqqSR7aM9",
+"location_2_directions_label": "How to Get Here",
+"location_2_directions_url": "/podcast-studio-dip/#getting-here",
 
 "locations_map_cta_label": "Open in Google Maps",
 

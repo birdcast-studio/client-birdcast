@@ -7501,3 +7501,8 @@ html.birdcasters-modal-open body {
   .seo-intro__grid { grid-template-columns: 1fr; gap: 24px; }
   .seo-intro__map { height: 280px; }
 }
+
+/* Second button on the homepage location card */
+.location-card__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.location-card__link--outline { background: transparent; border: 1px solid rgba(1, 134, 220, 0.72); box-shadow: none; }
+@media (max-width: 640px) { .location-card__actions { flex-direction: column; } }
