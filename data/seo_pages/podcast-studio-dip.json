@@ -57,7 +57,7 @@
     "url": "/podcast-studio-dip/",
     "slug": "podcast-studio-dip",
     "seo_title": "Podcast Studio in Dubai Investment Park | Birdcast",
-    "seo_description": "Record podcasts, interviews, reels and branded content at Birdcast’s Dubai Investment Park studio.",
+    "seo_description": "Podcast and video studio in Dubai Investment Park, close to Expo City, Dubai South, JVC and Al Barsha. Free parking, open daily 9am–10pm.",
     "h1": "Podcast Studio in Dubai Investment Park",
     "subtitle": "Use a production-friendly studio in Dubai Investment Park for podcasts, interviews, short-form content and team shoots.",
     "primary_cta_label": "Book DIP Studio",
@@ -95,7 +95,19 @@
     "faq": [
       {
         "question": "Where is the DIP studio?",
-        "answer": "Birdcast has a studio in Dubai Investment Park suitable for podcasts, reels, interviews, branded content and production work."
+        "answer": "Birdcast is at Arenco Building 4, Level 6, Office 611, Dubai Investment Park 1, Dubai. It's open every day from 9am to 10pm."
+      },
+      {
+        "question": "How far is the studio from Expo City and Dubai South?",
+        "answer": "About 5 km. Birdcast is in Dubai Investment Park, a short drive from Expo City Dubai and Dubai South along Sheikh Mohammed Bin Zayed Road."
+      },
+      {
+        "question": "Is Birdcast close to JVC and Al Barsha?",
+        "answer": "Yes. The studio is about 8 km from Jumeirah Village Circle, and reached from Al Barsha via Al Khail Road or Sheikh Mohammed Bin Zayed Road, with free parking on arrival."
+      },
+      {
+        "question": "Is there parking at the studio?",
+        "answer": "Yes. Parking is free and unlimited for you and your guests."
       },
       {
         "question": "Can social content be recorded at the DIP studio?",
@@ -127,6 +139,14 @@
       "Podcast and interview sessions",
       "Professional sound and cameras",
       "Easy booking and delivery"
-    ]
+    ],
+    "intro_title": "Getting to the studio",
+    "intro": [
+      "Birdcast is in Dubai Investment Park 1 (Arenco Building 4, Level 6, Office 611), with free, unlimited parking for you and your guests. The studio is open every day from 9am to 10pm.",
+      "From Expo City Dubai and Dubai South, it's about 5 km, a short drive along Sheikh Mohammed Bin Zayed Road. From Jumeirah Village Circle (JVC), JVT and Arjan, it's about 8 km, without the drive into Media City. From Al Barsha and Barsha Heights, take Al Khail Road or Sheikh Mohammed Bin Zayed Road south and skip the Sheikh Zayed Road traffic.",
+      "Every session is run by a broadcast professional. The studio is led by founder Baligh Mhanna, who has around 30 years of experience with the BBC, CNN, Sky News Arabia and Sky Sports."
+    ],
+    "map_embed": "https://www.google.com/maps?q=Dubai%20Investment%20Park%201%20Arenco%20Building%204%20Level%206%20Office%20611%20Dubai&output=embed",
+    "map_url": "https://maps.app.goo.gl/sQDpoQH8JqqSR7aM9"
   }
 }

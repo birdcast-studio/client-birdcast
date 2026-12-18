@@ -60,10 +60,18 @@
     {{ with $p.intro }}
     <section class="seo-section seo-section--light seo-intro">
       <div class="seo-section__inner">
-        <div class="seo-section__head">
-          <div class="seo-section__eyebrow">{{ $p.intent }}</div>
-          <h2>{{ $p.intro_title }}</h2>
-          {{ range . }}<p>{{ . }}</p>{{ end }}
+        <div class="{{ if $p.map_embed }}seo-intro__grid{{ end }}">
+          <div class="seo-section__head">
+            <div class="seo-section__eyebrow">{{ $p.intent }}</div>
+            <h2>{{ $p.intro_title }}</h2>
+            {{ range . }}<p>{{ . }}</p>{{ end }}
+            {{ with $p.map_url }}<p><a class="seo-intro__directions" href="{{ . }}" target="_blank" rel="noopener noreferrer">Get directions in Google Maps ›</a></p>{{ end }}
+          </div>
+          {{ with $p.map_embed }}
+          <div class="seo-intro__map">
+            <iframe src="{{ . }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of Birdcast Podcast Studio in Dubai Investment Park"></iframe>
+          </div>
+          {{ end }}
         </div>
       </div>
     </section>

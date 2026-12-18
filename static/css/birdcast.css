@@ -7489,3 +7489,15 @@ html.birdcasters-modal-open body {
   background: rgba(255, 255, 255, 0.92);
   color: #6a3fc9;
 }
+
+/* Map beside the intro text on SEO pages */
+.seo-intro__grid { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 40px; align-items: center; }
+.seo-intro__grid .seo-section__head { max-width: none; }
+.seo-intro__map { position: relative; height: 380px; border-radius: 20px; overflow: hidden; background: #040429; box-shadow: 0 2px 6px rgba(4, 4, 41, 0.06), 0 12px 32px rgba(4, 4, 41, 0.12), 0 28px 60px rgba(4, 4, 41, 0.08); }
+.seo-intro__map iframe { width: 100%; height: 100%; display: block; border: 0; }
+.seo-intro__directions { color: #0180D1; font-weight: 600; text-decoration: none; }
+.seo-intro__directions:hover { text-decoration: underline; }
+@media (max-width: 860px) {
+  .seo-intro__grid { grid-template-columns: 1fr; gap: 24px; }
+  .seo-intro__map { height: 280px; }
+}
