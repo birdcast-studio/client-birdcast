@@ -1,0 +1,163 @@
+{
+  "defaults": {
+    "brand": "Birdcast",
+    "city": "Dubai",
+    "booking_url": "https://booking.birdcast.me/?offer=first",
+    "whatsapp_url": "https://wa.me/971561886153",
+    "hero_eyebrow": "Birdcast Dubai",
+    "final_cta_title": "Ready to create professional content in Dubai?",
+    "final_cta_text": "Tell us what you want to record and the Birdcast team will guide you to the right studio, format and production setup.",
+    "final_cta_booking_label": "Book a Session",
+    "final_cta_whatsapp_label": "Talk on WhatsApp",
+    "global_trust_points": [
+      "Professional Dubai podcast studios",
+      "Multi-camera recording setup",
+      "Broadcast-level production experience",
+      "Fast delivery through Google Drive"
+    ],
+    "shared_process": [
+      {
+        "title": "Choose the session",
+        "text": "Book a standard podcast slot or message first if you need a custom setup, guests or extra content."
+      },
+      {
+        "title": "Plan the episode",
+        "text": "Confirm the topic, speakers, set preference, conversation flow and whether you need video clips."
+      },
+      {
+        "title": "Record in studio",
+        "text": "Capture the podcast with professional microphones, cameras, lighting and studio support."
+      },
+      {
+        "title": "Receive files",
+        "text": "Get your recording prepared for editing, publishing, repurposing or review."
+      }
+    ],
+    "shared_why": [
+      {
+        "title": "Studio quality",
+        "text": "Record in a professional environment built for podcasts, interviews, social content and business media."
+      },
+      {
+        "title": "Broadcast experience",
+        "text": "Birdcast is led by people with serious broadcast and media production experience."
+      },
+      {
+        "title": "Clear production flow",
+        "text": "From planning to recording and delivery, the process is structured and easy to follow."
+      },
+      {
+        "title": "Dubai location",
+        "text": "Use Birdcast studio setups in Dubai Investment Park for your shoot."
+      }
+    ]
+  },
+  "page": {
+    "key": "podcast-studio-jvc-dubai",
+    "url": "/podcast-studio-jvc-dubai/",
+    "slug": "podcast-studio-jvc-dubai",
+    "seo_title": "Podcast Studio near JVC (Jumeirah Village Circle) | Birdcast",
+    "seo_description": "A broadcast-quality podcast and video studio close to Jumeirah Village Circle (JVC), in Dubai Investment Park. Free parking, open daily 9am–10pm.",
+    "h1": "Podcast Studio near JVC",
+    "subtitle": "Record your podcast, reels or business videos close to JVC, in a studio with free parking and a broadcast professional on every shoot.",
+    "primary_cta_label": "Book a Session",
+    "primary_cta_url": "https://booking.birdcast.me/?offer=first",
+    "secondary_cta_label": "Get Directions",
+    "secondary_cta_url": "https://maps.app.goo.gl/sQDpoQH8JqqSR7aM9",
+    "cta_type": "booking",
+    "intent": "Podcast studio near JVC",
+    "audience_note": "For founders, creators, coaches, clinics and agencies based in Jumeirah Village Circle and nearby communities such as JVT, Arjan and Al Barsha South.",
+    "audiences": [
+      {
+        "title": "Founders and small businesses",
+        "text": "Build trust with a regular video podcast or reels series recorded close to where you work."
+      },
+      {
+        "title": "Coaches and consultants",
+        "text": "Turn your expertise into episodes, course videos and short clips in one session."
+      },
+      {
+        "title": "Clinics and healthcare",
+        "text": "Record doctor-led explainer videos and interviews in a calm, professional setting."
+      },
+      {
+        "title": "Real estate teams",
+        "text": "Produce market updates, property talk shows and agent profiles for social media."
+      }
+    ],
+    "record_formats": [
+      "Video podcasts",
+      "Interviews and panel conversations",
+      "Reels and short-form clips",
+      "Corporate and training videos",
+      "Live streams"
+    ],
+    "faq": [
+      {
+        "question": "How far is the studio from JVC?",
+        "answer": "Birdcast is in Dubai Investment Park, about 8 km from Jumeirah Village Circle, so you avoid the drive into Media City."
+      },
+      {
+        "question": "Can I record reels as well as a podcast?",
+        "answer": "Yes. Many clients record a full episode and a set of short clips in the same session, or book a reels package."
+      },
+      {
+        "question": "Is there parking at the studio?",
+        "answer": "Yes. The Birdcast studio in Dubai Investment Park has free, unlimited parking for you and your guests."
+      },
+      {
+        "question": "How much does a session cost?",
+        "answer": "Studio recording is AED 399 per hour, with a lower price on the first hour of your first booking. Prices exclude 5% VAT, and every option is listed on this page."
+      },
+      {
+        "question": "What are the opening hours?",
+        "answer": "The studio is open every day from 9am to 10pm."
+      }
+    ],
+    "related": [
+      "podcast-studio-dip",
+      "podcast-studio-dubai",
+      "reels-packages-dubai",
+      "content-studio-for-founders-dubai"
+    ],
+    "process_title": "From booking to recording",
+    "process_description": "Book online, choose your set, and arrive to a studio that is already lit and set up for you.",
+    "hero_features": [
+      "Close to JVC, JVT and Arjan",
+      "Free parking for you and your guests",
+      "Broadcast professional on every shoot",
+      "Open daily, 9am–10pm"
+    ],
+    "pricing_title": "Podcast studio prices",
+    "pricing_text": "Hourly rates for studio hire in Dubai. New customers get a lower price on the first hour of their first booking. Prices exclude 5% VAT.",
+    "pricing": [
+      {
+        "name": "Studio Recording",
+        "price": "AED 399",
+        "first": "AED 350",
+        "note": "Multi-camera video and audio recording with a technician. Raw files delivered.",
+        "url": "https://booking.birdcast.me/?offer=first&service=record"
+      },
+      {
+        "name": "Record + Live Camera Cut",
+        "price": "AED 550",
+        "first": "AED 480",
+        "note": "Cameras switched live while you record, so you leave with a cut video on the day.",
+        "url": "https://booking.birdcast.me/?offer=first&service=live-cut"
+      },
+      {
+        "name": "Record + Full Edit",
+        "price": "AED 800",
+        "first": "AED 700",
+        "note": "Recording plus full post-production by our editors.",
+        "url": "https://booking.birdcast.me/?offer=first&service=edit"
+      }
+    ],
+    "intro_title": "A professional podcast studio close to JVC",
+    "intro": [
+      "If you live or work in JVC, most podcast studios mean a drive to Media City or Al Barsha. Birdcast is in nearby Dubai Investment Park, with free parking and no Sheikh Zayed Road traffic to deal with.",
+      "The studio is led by founder Baligh Mhanna, who has around 30 years of broadcast experience with the BBC, CNN, Sky News Arabia and Sky Sports. A broadcast professional runs every session, so your cameras, sound and lighting are handled while you focus on the conversation.",
+      "Choose from three sets (Tron, Ciera and Contemporary), with lighting that can be matched to your brand colours. Record with up to five cameras, and leave with raw files, a live-cut video on the day, or a fully edited episode."
+    ]
+  }
+}

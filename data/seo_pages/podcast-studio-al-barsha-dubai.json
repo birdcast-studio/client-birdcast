@@ -1,0 +1,163 @@
+{
+  "defaults": {
+    "brand": "Birdcast",
+    "city": "Dubai",
+    "booking_url": "https://booking.birdcast.me/?offer=first",
+    "whatsapp_url": "https://wa.me/971561886153",
+    "hero_eyebrow": "Birdcast Dubai",
+    "final_cta_title": "Ready to create professional content in Dubai?",
+    "final_cta_text": "Tell us what you want to record and the Birdcast team will guide you to the right studio, format and production setup.",
+    "final_cta_booking_label": "Book a Session",
+    "final_cta_whatsapp_label": "Talk on WhatsApp",
+    "global_trust_points": [
+      "Professional Dubai podcast studios",
+      "Multi-camera recording setup",
+      "Broadcast-level production experience",
+      "Fast delivery through Google Drive"
+    ],
+    "shared_process": [
+      {
+        "title": "Choose the session",
+        "text": "Book a standard podcast slot or message first if you need a custom setup, guests or extra content."
+      },
+      {
+        "title": "Plan the episode",
+        "text": "Confirm the topic, speakers, set preference, conversation flow and whether you need video clips."
+      },
+      {
+        "title": "Record in studio",
+        "text": "Capture the podcast with professional microphones, cameras, lighting and studio support."
+      },
+      {
+        "title": "Receive files",
+        "text": "Get your recording prepared for editing, publishing, repurposing or review."
+      }
+    ],
+    "shared_why": [
+      {
+        "title": "Studio quality",
+        "text": "Record in a professional environment built for podcasts, interviews, social content and business media."
+      },
+      {
+        "title": "Broadcast experience",
+        "text": "Birdcast is led by people with serious broadcast and media production experience."
+      },
+      {
+        "title": "Clear production flow",
+        "text": "From planning to recording and delivery, the process is structured and easy to follow."
+      },
+      {
+        "title": "Dubai location",
+        "text": "Use Birdcast studio setups in Dubai Investment Park for your shoot."
+      }
+    ]
+  },
+  "page": {
+    "key": "podcast-studio-al-barsha-dubai",
+    "url": "/podcast-studio-al-barsha-dubai/",
+    "slug": "podcast-studio-al-barsha-dubai",
+    "seo_title": "Podcast Studio for Al Barsha, Dubai | Birdcast",
+    "seo_description": "Looking for a podcast studio near Al Barsha? Birdcast offers broadcast-quality podcast and video recording in Dubai Investment Park, with free parking and a broadcast professional on every shoot.",
+    "h1": "Podcast Studio for Al Barsha",
+    "subtitle": "A broadcast-led podcast and video studio for Al Barsha and Barsha South, with free parking and a professional running every session.",
+    "primary_cta_label": "Book a Session",
+    "primary_cta_url": "https://booking.birdcast.me/?offer=first",
+    "secondary_cta_label": "Get Directions",
+    "secondary_cta_url": "https://maps.app.goo.gl/sQDpoQH8JqqSR7aM9",
+    "cta_type": "booking",
+    "intent": "Podcast studio Al Barsha",
+    "audience_note": "For businesses, creators and teams in Al Barsha, Barsha South and Barsha Heights who want broadcast quality and easy parking.",
+    "audiences": [
+      {
+        "title": "Companies and brands",
+        "text": "Record executive interviews, company podcasts and campaign content with a broadcast professional in charge."
+      },
+      {
+        "title": "Clinics and healthcare",
+        "text": "Produce doctor-led explainers and patient-education videos in a calm studio."
+      },
+      {
+        "title": "Creators",
+        "text": "Record full episodes and short clips in one session, with multi-camera video included."
+      },
+      {
+        "title": "Agencies",
+        "text": "Bring your clients to a studio with three sets and lighting matched to their brand."
+      }
+    ],
+    "record_formats": [
+      "Video podcasts",
+      "Interviews and panel conversations",
+      "Reels and short-form clips",
+      "Corporate and training videos",
+      "Live streams"
+    ],
+    "faq": [
+      {
+        "question": "Where is the studio compared with Al Barsha?",
+        "answer": "Birdcast is in Dubai Investment Park, south of Al Barsha, reached via Al Khail Road or Sheikh Mohammed Bin Zayed Road."
+      },
+      {
+        "question": "What makes Birdcast different from other studios?",
+        "answer": "Every session is run by a broadcast professional, led by founder Baligh Mhanna, who has around 30 years of experience with the BBC, CNN and Sky. You get broadcast-standard sound, lighting and camera work, not just a room to hire."
+      },
+      {
+        "question": "Is there parking at the studio?",
+        "answer": "Yes. The Birdcast studio in Dubai Investment Park has free, unlimited parking for you and your guests."
+      },
+      {
+        "question": "How much does a session cost?",
+        "answer": "Studio recording is AED 399 per hour, with a lower price on the first hour of your first booking. Prices exclude 5% VAT, and every option is listed on this page."
+      },
+      {
+        "question": "What are the opening hours?",
+        "answer": "The studio is open every day from 9am to 10pm."
+      }
+    ],
+    "related": [
+      "podcast-studio-dip",
+      "podcast-studio-dubai",
+      "corporate-podcast-recording-dubai",
+      "interview-studio-dubai"
+    ],
+    "process_title": "From booking to recording",
+    "process_description": "Book online, choose your set, and arrive to a studio that is already lit and set up for you.",
+    "hero_features": [
+      "Free, unlimited parking",
+      "Broadcast professional on every shoot",
+      "Three sets, brand-matched lighting",
+      "Open daily, 9am–10pm"
+    ],
+    "pricing_title": "Podcast studio prices",
+    "pricing_text": "Hourly rates for studio hire in Dubai. New customers get a lower price on the first hour of their first booking. Prices exclude 5% VAT.",
+    "pricing": [
+      {
+        "name": "Studio Recording",
+        "price": "AED 399",
+        "first": "AED 350",
+        "note": "Multi-camera video and audio recording with a technician. Raw files delivered.",
+        "url": "https://booking.birdcast.me/?offer=first&service=record"
+      },
+      {
+        "name": "Record + Live Camera Cut",
+        "price": "AED 550",
+        "first": "AED 480",
+        "note": "Cameras switched live while you record, so you leave with a cut video on the day.",
+        "url": "https://booking.birdcast.me/?offer=first&service=live-cut"
+      },
+      {
+        "name": "Record + Full Edit",
+        "price": "AED 800",
+        "first": "AED 700",
+        "note": "Recording plus full post-production by our editors.",
+        "url": "https://booking.birdcast.me/?offer=first&service=edit"
+      }
+    ],
+    "intro_title": "Broadcast quality, without the Al Barsha parking hunt",
+    "intro": [
+      "Al Barsha has plenty of podcast studios, but most sit in busy office towers where parking and Sheikh Zayed Road traffic eat into your session. Birdcast is in Dubai Investment Park, with free, unlimited parking and an easy drive along Al Khail Road or Sheikh Mohammed Bin Zayed Road.",
+      "The studio is led by founder Baligh Mhanna, who has around 30 years of broadcast experience with the BBC, CNN, Sky News Arabia and Sky Sports. A broadcast professional runs every session, so your cameras, sound and lighting are handled while you focus on the conversation.",
+      "Choose from three sets (Tron, Ciera and Contemporary), with lighting that can be matched to your brand colours. Record with up to five cameras, and leave with raw files, a live-cut video on the day, or a fully edited episode."
+    ]
+  }
+}
