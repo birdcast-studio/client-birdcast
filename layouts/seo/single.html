@@ -66,6 +66,7 @@
             <h2>{{ $p.intro_title }}</h2>
             {{ range . }}<p>{{ . }}</p>{{ end }}
             {{ with $p.map_url }}<a class="seo-intro__directions" href="{{ . }}" target="_blank" rel="noopener noreferrer">Directions to studio <span>›</span></a>{{ end }}
+            {{ if or $p.apple_maps_url $p.waze_url }}<p class="seo-intro__other-maps">Or open in {{ with $p.apple_maps_url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Apple Maps</a>{{ end }}{{ if and $p.apple_maps_url $p.waze_url }} · {{ end }}{{ with $p.waze_url }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Waze</a>{{ end }}</p>{{ end }}
           </div>
           {{ with $p.map_embed }}
           <div class="seo-intro__map">

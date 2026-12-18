@@ -7507,3 +7507,7 @@ html.birdcasters-modal-open body {
 .location-card__actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .location-card__link--outline { background: transparent; border: 1px solid rgba(1, 134, 220, 0.72); box-shadow: none; }
 @media (max-width: 640px) { .location-card__actions { flex-direction: column; } }
+
+.seo-intro .seo-intro__other-maps { margin-top: 12px; font-size: 14px; }
+.seo-intro__other-maps a { color: #0180D1; font-weight: 700; text-decoration: none; }
+.seo-intro__other-maps a:hover { text-decoration: underline; }
