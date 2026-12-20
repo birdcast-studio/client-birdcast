@@ -56,16 +56,16 @@
     "key": "video-podcast-studio-dubai",
     "url": "/video-podcast-studio-dubai/",
     "slug": "video-podcast-studio-dubai",
-    "seo_title": "Video Podcast Studio Dubai | Multi-Camera from AED 350 | Birdcast",
-    "seo_description": "Record a multi-camera video podcast in Dubai with broadcast lighting, Shure mics and a technician. Live camera cutting and full editing available. First session from AED 350.",
-    "h1": "Video Podcast Studio in Dubai",
-    "subtitle": "Record a multi-camera video podcast in Dubai Investment Park, with broadcast lighting, professional sound and a technician on every session. Leave with the raw files, a live-cut episode or a fully edited show.",
+    "seo_title": "Video Podcast Production Company Dubai | Birdcast",
+    "seo_description": "Full video podcast production in Dubai: planning, multi-camera shoot, live mix, edit, reels and thumbnails. Trusted by Danone, EDB and Doctify.",
+    "h1": "Video Podcast Production in Dubai",
+    "subtitle": "Birdcast produces broadcast-quality video podcasts for brands, founders and experts in Dubai: planning, multi-camera shoot, live mix, edit, reels and thumbnails. Book a single studio session or hand us the whole show.",
     "primary_cta_label": "Book a Session",
     "primary_cta_url": "https://booking.birdcast.me/?offer=first",
     "secondary_cta_label": "View Podcast Sets",
     "secondary_cta_url": "/#sets",
     "cta_type": "booking",
-    "intent": "Video podcast studio Dubai",
+    "intent": "Video podcast production Dubai",
     "audience_note": "For creators, founders, brands and teams that want podcast content ready for YouTube, LinkedIn and social platforms.",
     "audiences": [
       {
@@ -86,13 +86,21 @@
       }
     ],
     "record_formats": [
-      "Multi-camera video podcast episodes",
-      "YouTube conversation shows",
-      "Founder discussion recordings",
-      "Guest interview podcast episodes",
-      "Podcast highlight clips"
+      "Corporate and branded video podcasts",
+      "Executive interviews and CEO series",
+      "Multi-camera YouTube conversation shows",
+      "Live-mixed recordings and live streams",
+      "Reels, shorts and thumbnails from every episode"
     ],
     "faq": [
+      {
+        "question": "Do you produce the whole podcast or just rent the studio?",
+        "answer": "Both. You can book the studio by the hour, or Birdcast can produce the whole show: planning, multi-camera shoot, live mix, editing, reels and thumbnails, all in-house."
+      },
+      {
+        "question": "Can you film our podcast at our office or an event?",
+        "answer": "Yes. Birdcast brings cameras, audio and lighting to your location anywhere in Dubai, including offices, hotels and trade-show stands."
+      },
       {
         "question": "How much does a video podcast studio cost in Dubai?",
         "answer": "Video podcast recording at Birdcast starts at AED 399 per hour with multi-camera video, professional audio and a technician, or AED 350 for the first hour of your first booking. A live camera cut is AED 550 per hour and recording with full editing is AED 800 per hour. Prices exclude 5% VAT."
@@ -128,16 +136,17 @@
       "linkedin-video-recording-dubai",
       "short-form-content-studio-dubai"
     ],
-    "process_title": "From conversation plan to video podcast episode",
+    "process_title": "How we produce your video podcast",
     "process_description": "Video podcasts need both strong conversation flow and a visual setup that works across YouTube, LinkedIn and social clips.",
     "hero_features": [
-      "Multi-camera video podcast recording",
-      "Live camera cut on the day",
-      "Full editing available",
-      "First session from AED 350"
+      "Full video podcast production",
+      "Multi-camera shoot with live mix",
+      "Editing, reels and thumbnails",
+      "Trusted by Danone, EDB and Doctify"
     ],
-    "intro_title": "Video podcasts that look like a broadcast show",
+    "intro_title": "A video podcast production company with a broadcast background",
     "intro": [
+      "Birdcast is a video podcast production company in Dubai. Every shoot is run by our founder, a broadcast director with 30 years at the BBC, CNN, Sky News Arabia and Bloomberg, so your show is planned, lit, recorded and edited to television standards. Clients include Emirates Development Bank (a 13-episode CEO series), Danone (a 10-part global series), Doctify, Johnson & Johnson and Neutrogena.",
       "A video podcast is judged on screen first. Viewers decide within seconds whether a show looks professional, so lighting, camera angles and sound matter as much as the conversation. Birdcast's video podcast studio in Dubai is set up for exactly that, with multiple cameras on the host and guests, broadcast lighting and Shure microphones on every session.",
       "You can record and take the raw camera files away, have our technician switch the cameras live so you leave with a cut episode on the day, or hand everything to our editors for a finished show. Episodes are made for YouTube, LinkedIn and Spotify video, and can be cut into reels and shorts for social media.",
       "The studio is run by a team with decades of broadcast television experience, so a video podcast here follows the same workflow as a TV interview: planned, lit and recorded properly the first time."
@@ -165,6 +174,24 @@
         "first": "AED 700",
         "note": "Recording plus full post-production by our editors.",
         "url": "https://booking.birdcast.me/?offer=first&service=edit"
+      }
+    ],
+    "process_steps": [
+      {
+        "title": "Plan",
+        "text": "We agree the format, set, camera angles, guests and episode run with you."
+      },
+      {
+        "title": "Shoot",
+        "text": "Multi-camera recording on Blackmagic cameras with Shure microphones and broadcast lighting."
+      },
+      {
+        "title": "Live mix and edit",
+        "text": "Cameras cut live on the day, then colour, sound, graphics and subtitles in the edit."
+      },
+      {
+        "title": "Deliver",
+        "text": "Full episodes, reels, shorts and thumbnails ready to publish on YouTube, LinkedIn and Spotify."
       }
     ]
   }

@@ -234,7 +234,7 @@
   "birdcasters_form_message_placeholder": "Tell us what you want to create",
 
   "services_explore_label": "Explore our studio services:",
-  "services_explore_links": [{"label": "Podcast studio in Dubai", "url": "/podcast-studio-dubai/"}, {"label": "Video podcast studio", "url": "/video-podcast-studio-dubai/"}, {"label": "YouTube video studio", "url": "/youtube-video-studio-dubai/"}, {"label": "Corporate video production", "url": "/corporate-video-production-dubai/"}, {"label": "Training video recording", "url": "/training-video-recording-dubai/"}, {"label": "Interview studio", "url": "/interview-studio-dubai/"}],
+  "services_explore_links": [{"label": "Podcast studio in Dubai", "url": "/podcast-studio-dubai/"}, {"label": "Video podcast production", "url": "/video-podcast-studio-dubai/"}, {"label": "YouTube video studio", "url": "/youtube-video-studio-dubai/"}, {"label": "Corporate video production", "url": "/corporate-video-production-dubai/"}, {"label": "Training video recording", "url": "/training-video-recording-dubai/"}, {"label": "Interview studio", "url": "/interview-studio-dubai/"}],
 
   "reviews_eyebrow": "Google Reviews",
   "reviews_title": "Trusted by creators, teams and founders",
