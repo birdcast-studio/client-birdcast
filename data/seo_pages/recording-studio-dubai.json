@@ -1,0 +1,175 @@
+{
+  "defaults": {
+    "brand": "Birdcast",
+    "city": "Dubai",
+    "booking_url": "https://booking.birdcast.me/?offer=first",
+    "whatsapp_url": "https://wa.me/971561886153",
+    "hero_eyebrow": "Birdcast Dubai",
+    "final_cta_title": "Ready to create professional content in Dubai?",
+    "final_cta_text": "Tell us what you want to record and the Birdcast team will guide you to the right studio, format and production setup.",
+    "final_cta_booking_label": "Book a Session",
+    "final_cta_whatsapp_label": "Talk on WhatsApp",
+    "global_trust_points": [
+      "Professional Dubai podcast studios",
+      "Multi-camera recording setup",
+      "Broadcast-level production experience",
+      "Fast delivery through Google Drive"
+    ],
+    "shared_process": [
+      {
+        "title": "Choose the session",
+        "text": "Book a standard podcast slot or message first if you need a custom setup, guests or extra content."
+      },
+      {
+        "title": "Plan the episode",
+        "text": "Confirm the topic, speakers, set preference, conversation flow and whether you need video clips."
+      },
+      {
+        "title": "Record in studio",
+        "text": "Capture the podcast with professional microphones, cameras, lighting and studio support."
+      },
+      {
+        "title": "Receive files",
+        "text": "Get your recording prepared for editing, publishing, repurposing or review."
+      }
+    ],
+    "shared_why": [
+      {
+        "title": "Studio quality",
+        "text": "Record in a professional environment built for podcasts, interviews, social content and business media."
+      },
+      {
+        "title": "Broadcast experience",
+        "text": "Birdcast is led by people with serious broadcast and media production experience."
+      },
+      {
+        "title": "Clear production flow",
+        "text": "From planning to recording and delivery, the process is structured and easy to follow."
+      },
+      {
+        "title": "Dubai location",
+        "text": "Use Birdcast studio setups in Dubai Investment Park for your shoot."
+      }
+    ]
+  },
+  "page": {
+    "key": "recording-studio-dubai",
+    "url": "/recording-studio-dubai/",
+    "slug": "recording-studio-dubai",
+    "seo_title": "Recording Studio in Dubai for Podcasts, Interviews & Video | Birdcast",
+    "seo_description": "Spoken-word and video recording studio in Dubai Investment Park. Multi-camera video, broadcast sound and a technician on every session. Open daily 9am–10pm. Book online.",
+    "h1": "Recording Studio in Dubai for Voice and Video",
+    "subtitle": "A broadcast-standard studio in Dubai Investment Park for podcasts, interviews, talking-head video and courses, with multi-camera video, clean sound and a technician on every session.",
+    "primary_cta_label": "Book a Recording Session",
+    "primary_cta_url": "https://booking.birdcast.me/?offer=first",
+    "secondary_cta_label": "View Podcast Sets",
+    "secondary_cta_url": "/#sets",
+    "cta_type": "booking",
+    "intent": "Recording studio Dubai (spoken word and video)",
+    "audience_note": "For anyone who needs to record people speaking on camera and on microphone: hosts, founders, experts, trainers and company teams. Birdcast is a spoken-word and video studio, not a music recording studio.",
+    "audiences": [
+      {
+        "title": "Podcast hosts",
+        "text": "Record audio and video episodes in a treated room, with the cameras, microphones and lighting already set."
+      },
+      {
+        "title": "Founders and leaders",
+        "text": "Record interviews, announcements and thought-leadership pieces that look and sound like broadcast."
+      },
+      {
+        "title": "Trainers and educators",
+        "text": "Record course modules, lessons and explainers with consistent framing and sound across every session."
+      },
+      {
+        "title": "Company teams",
+        "text": "Record internal updates, panels and client-facing video without building a studio in the office."
+      }
+    ],
+    "record_formats": [
+      "Audio and video podcasts",
+      "One-to-one and panel interviews",
+      "Talking-head and to-camera video",
+      "Course and training modules",
+      "Live-mixed shows and live streams"
+    ],
+    "faq": [
+      {
+        "question": "Is Birdcast a music recording studio?",
+        "answer": "No. Birdcast is a spoken-word and video studio, set up for podcasts, interviews, talking-head video, courses and live-mixed shows. It is not equipped for music tracking or mixing."
+      },
+      {
+        "question": "How much does a recording studio cost in Dubai at Birdcast?",
+        "answer": "A Studio Recording session is AED 399 per hour, with a lower price on the first hour of your first booking. Record + Live Camera Cut is AED 550 per hour and Record + Full Edit is AED 800 per hour. Prices exclude 5% VAT. Current prices are always shown on the booking page."
+      },
+      {
+        "question": "Is video included, or only audio?",
+        "answer": "Video is included. Every session is recorded on multiple cameras with broadcast lighting, alongside professional microphones."
+      },
+      {
+        "question": "Do I need to bring my own engineer?",
+        "answer": "No. A technician runs every session, handling cameras, sound and lighting, so you can concentrate on what you are saying."
+      },
+      {
+        "question": "Can I leave with a finished video on the same day?",
+        "answer": "Yes, if you book Record + Live Camera Cut. The cameras are switched live while you record, as in a television studio, so the programme is cut by the end of the session."
+      },
+      {
+        "question": "Which sets are available?",
+        "answer": "There are three sets: Tron, Ciera and Contemporary. You choose your set when you book."
+      },
+      {
+        "question": "Where is the studio and when is it open?",
+        "answer": "Birdcast is at Arenco Building 4, Level 6, Office 611, Dubai Investment Park 1, Dubai, with free parking. The studio is open every day from 9am to 10pm."
+      },
+      {
+        "question": "How do payment and cancellation work?",
+        "answer": "Sessions are paid in full when you book. More than 48 hours before your session, you can cancel for a full refund or reschedule for free. Between 24 and 48 hours, 50% is charged, or you can reschedule once for free instead. Under 24 hours, or for a no-show, the full fee applies."
+      }
+    ],
+    "related": [
+      "podcast-studio-dubai",
+      "video-podcast-studio-dubai",
+      "interview-studio-dubai",
+      "course-recording-studio-dubai"
+    ],
+    "process_title": "From booking to recorded files",
+    "process_description": "A recording session runs best when the format, speakers and intended outputs are agreed before you arrive.",
+    "hero_features": [
+      "Spoken-word and video recording",
+      "Multi-camera video included",
+      "Technician on every session",
+      "Open daily 9am–10pm"
+    ],
+    "pricing_title": "Recording studio rates",
+    "pricing_text": "Hourly rates for recording at Birdcast in Dubai. New customers get a lower price on the first hour of their first booking. Prices exclude 5% VAT.",
+    "pricing": [
+      {
+        "name": "Studio Recording",
+        "price": "AED 399",
+        "first": "AED 350",
+        "note": "Multi-camera video and audio recording with a technician. Raw files delivered.",
+        "url": "https://booking.birdcast.me/?offer=first&service=record"
+      },
+      {
+        "name": "Record + Live Camera Cut",
+        "price": "AED 550",
+        "first": "AED 480",
+        "note": "Cameras switched live while you record, so you leave with a cut video on the day.",
+        "url": "https://booking.birdcast.me/?offer=first&service=live-cut"
+      },
+      {
+        "name": "Record + Full Edit",
+        "price": "AED 800",
+        "first": "AED 700",
+        "note": "Recording plus full post-production by our editors.",
+        "url": "https://booking.birdcast.me/?offer=first&service=edit"
+      }
+    ],
+    "intro_title": "A recording studio built around the spoken word",
+    "intro": [
+      "Most recording studios in Dubai are built for music. Birdcast is built for people talking: podcast hosts, interviewers, experts and executives who need to be heard clearly and seen well. The room is acoustically treated for speech, the sets are lit for camera, and every session includes multi-camera video as standard.",
+      "The studio is led by founder Baligh Mhanna, who has around 30 years of broadcast experience with the BBC, CNN, Sky News Arabia and Bloomberg. That shapes how sessions run: a technician manages the cameras, sound and lighting, levels are checked before you start, and you leave with files that are ready to edit or publish.",
+      "Choose a straight recording and take the raw files away, have the cameras switched live so you leave with a cut programme on the day, or hand the edit to the Birdcast team. All three are booked online by the hour."
+    ]
+  }
+}
