@@ -27,7 +27,7 @@
         <ul>
           {{ range .inc }}<li class="yes">{{ . }}</li>{{ end }}
         </ul>
-        <a class="pk-btn{{ if .featured }} pk-btn--primary{{ end }}" href="{{ $book }}/?service={{ .id }}" target="_blank" rel="noopener">Book now</a>
+        <a class="pk-btn{{ if .featured }} pk-btn--primary{{ end }}" href="{{ $book }}&service={{ .id }}" target="_blank" rel="noopener">Book now</a>
       </article>
       {{ end }}
     </section>
@@ -49,7 +49,7 @@
           {{ range $base }}<li class="yes">{{ . }}</li>{{ end }}
           {{ range $streamInc }}<li class="yes">{{ . }}</li>{{ end }}
         </ul>
-        <a class="pk-btn pk-btn--primary" href="{{ $book }}/?service=live-stream" target="_blank" rel="noopener">Book now</a>
+        <a class="pk-btn pk-btn--primary" href="{{ $book }}&service=live-stream" target="_blank" rel="noopener">Book now</a>
       </article>
       <article class="pk-card">
         <h2>On-Location Live Stream</h2>
