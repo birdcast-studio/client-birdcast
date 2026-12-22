@@ -221,6 +221,12 @@
             </a>
             {{ end }}
           {{ end }}
+          {{ range $p.guides }}
+            <a class="seo-related-card" href="{{ .url }}">
+              <strong>{{ .title }}</strong>
+              <em>Read the guide ›</em>
+            </a>
+          {{ end }}
         </div>
       </div>
     </section>

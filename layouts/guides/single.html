@@ -1,0 +1,60 @@
+{{ partial "core/head.html" . }}
+{{- $article := dict
+  "@context" "https://schema.org"
+  "@type" "Article"
+  "headline" .Title
+  "description" .Params.seo_description
+  "image" (.Params.og_image | absURL)
+  "datePublished" (.Date.Format "2006-01-02")
+  "dateModified" (.Lastmod.Format "2006-01-02")
+  "mainEntityOfPage" .Permalink
+  "author" (dict "@type" "Person" "name" "Baligh Mhanna" "jobTitle" "Founder and Broadcast Director" "url" "https://www.birdcast.me/#founder")
+  "publisher" (dict "@id" "https://www.birdcast.me/#business")
+-}}
+<body class="legal-page-body">
+  <script type="application/ld+json">{{ $article | jsonify | safeJS }}</script>
+  {{ partial "blocks/header.html" . }}
+  <main class="legal-page">
+    <section class="legal-hero">
+      <div class="legal-hero__inner">
+        <nav class="legal-breadcrumb" aria-label="Breadcrumb">
+          <a href="/" class="legal-breadcrumb__link">Home</a>
+          <span class="legal-breadcrumb__separator">/</span>
+          <span class="legal-breadcrumb__current">{{ .Title }}</span>
+        </nav>
+        <h1 class="legal-hero__title">{{ .Title }}</h1>
+        <div class="legal-hero__meta">
+          <span class="legal-hero__company">By Baligh Mhanna, Founder and Broadcast Director · Updated {{ .Lastmod.Format "2 January 2006" }}</span>
+        </div>
+      </div>
+    </section>
+    <section class="legal-section guide-section">
+      <div class="legal-container">
+        {{ with .Params.hero_image }}<img class="guide-image" src="{{ . }}" alt="{{ $.Params.hero_alt }}">{{ end }}
+        <article class="legal-prose guide-prose">
+          {{ .Content }}
+          {{ with .Params.faq }}
+          <h2>Common questions</h2>
+          {{ range . }}
+          <h3>{{ .question }}</h3>
+          <p>{{ .answer }}</p>
+          {{ end }}
+          {{ end }}
+        </article>
+        <div class="legal-help-card">
+          <div class="legal-help-card__text">
+            <h3>Ready to record your first episode?</h3>
+            <p>Visit the studio in Dubai Investment Park, see the three sets and talk through your idea with us.</p>
+          </div>
+          <div class="legal-help-card__actions">
+            <a href="https://booking.birdcast.me/?offer=first" target="_blank" rel="noopener noreferrer" class="legal-help-card__btn legal-help-card__btn--primary">Book a session</a>
+            <a href="https://wa.me/971561886153" target="_blank" rel="noopener noreferrer" class="legal-help-card__btn legal-help-card__btn--secondary">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  {{ partial "blocks/footer.html" . }}
+  {{ partial "core/scripts.html" . }}
+</body>
+</html>

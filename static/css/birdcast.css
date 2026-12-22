@@ -7511,3 +7511,47 @@ html.birdcasters-modal-open body {
 .seo-intro .seo-intro__other-maps { margin-top: 12px; font-size: 14px; }
 .seo-intro__other-maps a { color: #0180D1; font-weight: 700; text-decoration: none; }
 .seo-intro__other-maps a:hover { text-decoration: underline; }
+
+/* Guides (articles) */
+.guide-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--bc-radius-md, 24px);
+  margin: 0 0 36px;
+}
+
+.guide-prose ol {
+  margin: 0 0 24px;
+  padding-left: 22px;
+}
+
+.guide-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 24px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.guide-prose th,
+.guide-prose td {
+  padding: 12px 10px;
+  text-align: left;
+  border-bottom: 1px solid rgba(241, 241, 240, 0.14);
+}
+
+.guide-prose th {
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.guide-prose td:not(:first-child) {
+  white-space: nowrap;
+}
+
+.guide-prose a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
