@@ -194,6 +194,118 @@
         "title": "Receive your reels",
         "text": "Get 10 edited reels with subtitles, ready to post on Instagram, TikTok, YouTube Shorts and LinkedIn."
       }
-    ]
+    ],
+    "gallery": {
+      "eyebrow": "See the quality",
+      "title": "Well-known guests and real shows, filmed at Birdcast",
+      "text": "Stills from podcasts and interviews we've filmed, shown in the vertical shape of a reel. Choose the Tron, Ciera or Contemporary set for your own.",
+      "stills": [
+        {
+          "img": "/img/birdcasters-creator.webp",
+          "name": "Jason Derulo",
+          "sub": "Interview with Mario Nawfal",
+          "pos": "44%",
+          "zoom": 1
+        },
+        {
+          "img": "/img/shows/football-transit-tron-2.webp",
+          "name": "The Football Transit",
+          "sub": "Tron set",
+          "pos": "37%",
+          "zoom": 1
+        },
+        {
+          "img": "https://i.ytimg.com/vi/67yM_6isEyo/sddefault.jpg",
+          "name": "Daniel Priestley",
+          "sub": "Everyday Icons, Ciera set",
+          "pos": "36%",
+          "zoom": 1.35
+        },
+        {
+          "img": "/img/shows/andreeas-lab-contemporary.webp",
+          "name": "Andreea's Lab",
+          "sub": "Contemporary set",
+          "pos": "4%",
+          "zoom": 1
+        },
+        {
+          "img": "/img/shows/daniels-real-estate-tron-2.webp",
+          "name": "Daniel's Real Estate",
+          "sub": "Tron set",
+          "pos": "38%",
+          "zoom": 1
+        },
+        {
+          "img": "/img/birdcasters-athlete.webp",
+          "name": "Bacary Sagna",
+          "sub": "Former footballer",
+          "pos": "34%",
+          "zoom": 1
+        },
+        {
+          "img": "/img/shows/couple-minutes-contemporary-3.webp",
+          "name": "Couple Minutes",
+          "sub": "Contemporary set",
+          "pos": "62%",
+          "zoom": 1
+        },
+        {
+          "img": "https://i.ytimg.com/vi/gUzgDDTaBa4/maxresdefault.jpg",
+          "name": "Kelly Marie Hodgkin",
+          "sub": "Everyday Icons, Ciera set",
+          "pos": "53%",
+          "zoom": 1
+        }
+      ],
+      "reels": [],
+      "setup_title": "The set-up you film in",
+      "setup": [
+        {
+          "img": "/img/sets/set-tron-1.webp",
+          "title": "Tron set",
+          "alt": "Tron set at Birdcast, lit in blue with a black table"
+        },
+        {
+          "img": "/img/sets/set-ciera-1.webp",
+          "title": "Ciera set",
+          "alt": "Ciera set at Birdcast with two brown leather armchairs"
+        },
+        {
+          "img": "/img/sets/set-contemporary-1.webp",
+          "title": "Contemporary set",
+          "alt": "Contemporary set at Birdcast with two light grey chairs"
+        },
+        {
+          "img": "/img/included/camera-tron.webp",
+          "title": "Blackmagic cameras",
+          "alt": "Blackmagic camera on the Tron set"
+        },
+        {
+          "img": "/img/included/lighting-panel.webp",
+          "title": "Broadcast lighting",
+          "alt": "Studio lighting panel at Birdcast"
+        },
+        {
+          "img": "/img/included/sm7b-pair.webp",
+          "title": "Shure SM7B microphones",
+          "alt": "Two Shure SM7B microphones"
+        }
+      ],
+      "episodes_title": "Watch full episodes we've filmed",
+      "episodes": [
+        {
+          "id": "1Rn4SDgoR0c",
+          "poster": "https://i.ytimg.com/vi/1Rn4SDgoR0c/maxresdefault.jpg",
+          "title": "MEA Treasurers",
+          "host": "Series with Mohamad Kortam, episode 20"
+        },
+        {
+          "id": "hVU9kxIbhVU",
+          "poster": "https://i.ytimg.com/vi/hVU9kxIbhVU/maxresdefault.jpg",
+          "title": "Gulf for Good: The Podcast",
+          "host": "Series with Natalie Crampton, episode 9"
+        }
+      ]
+    }
   }
 }

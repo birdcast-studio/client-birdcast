@@ -78,6 +78,67 @@
     </section>
     {{ end }}
 
+    {{ with $p.gallery }}
+    <section class="seo-section seo-section--light seo-gallery" id="examples">
+      <div class="seo-section__inner">
+        <div class="seo-section__head">
+          <div class="seo-section__eyebrow">{{ .eyebrow }}</div>
+          <h2>{{ .title }}</h2>
+          <p>{{ .text }}</p>
+        </div>
+        {{ with .reels }}
+        <div class="seo-gallery__reels">
+          {{ range . }}<iframe src="{{ .embed }}" title="{{ .title }}" loading="lazy" allowfullscreen></iframe>{{ end }}
+        </div>
+        {{ end }}
+        <div class="seo-gallery__stills">
+          {{ range .stills }}
+          <figure>
+            <div class="seo-gallery__frame"><img src="{{ .img }}" alt="{{ .name }}, {{ .sub }}, filmed by Birdcast" loading="lazy" style="object-position: {{ .pos }} 50%; transform: scale({{ .zoom | default 1 }})"></div>
+            <figcaption><strong>{{ .name }}</strong><span>{{ .sub }}</span></figcaption>
+          </figure>
+          {{ end }}
+        </div>
+        {{ with .episodes }}
+        <h3 class="seo-gallery__subtitle">{{ $p.gallery.episodes_title }}</h3>
+        <div class="seo-gallery__episodes">
+          {{ range . }}
+          <figure>
+            <a class="seo-gallery__video" href="https://www.youtube.com/watch?v={{ .id }}" data-video="{{ .id }}" data-title="{{ .title }}" target="_blank" rel="noopener noreferrer" aria-label="Play {{ .title }} {{ .host }}">
+              <img src="{{ .poster }}" alt="{{ .title }} {{ .host }}" loading="lazy">
+              <span class="seo-gallery__play" aria-hidden="true"></span>
+            </a>
+            <figcaption><strong>{{ .title }}</strong><span>{{ .host }}</span></figcaption>
+          </figure>
+          {{ end }}
+        </div>
+        <script>
+        document.querySelectorAll('.seo-gallery__video').forEach(function(a){
+          a.addEventListener('click',function(e){
+            if(e.metaKey||e.ctrlKey||e.shiftKey) return;
+            e.preventDefault();
+            var f=document.createElement('iframe');
+            f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.video+'?autoplay=1&rel=0';
+            f.title=a.dataset.title; f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen=true;
+            f.referrerPolicy='strict-origin-when-cross-origin';
+            f.className='seo-gallery__player'; a.replaceWith(f); f.focus();
+          });
+        });
+        </script>
+        {{ end }}
+        <h3 class="seo-gallery__subtitle">{{ .setup_title }}</h3>
+        <div class="seo-gallery__setup">
+          {{ range .setup }}
+          <figure>
+            <img src="{{ .img }}" alt="{{ .alt }}" loading="lazy">
+            <figcaption><strong>{{ .title }}</strong></figcaption>
+          </figure>
+          {{ end }}
+        </div>
+      </div>
+    </section>
+    {{ end }}
+
     {{ with $p.pricing }}
     <section class="seo-pricing" id="prices">
       <div class="seo-pricing__inner">
