@@ -222,10 +222,10 @@
           "zoom": 1.35
         },
         {
-          "img": "/img/shows/andreeas-lab-closeup.webp",
-          "name": "Andreea's Lab",
-          "sub": "Contemporary set",
-          "pos": "50%",
+          "img": "/img/shows/isellevo-tron-3.webp",
+          "name": "iSellEvo",
+          "sub": "Tron set",
+          "pos": "53%",
           "zoom": 1
         },
         {
@@ -291,19 +291,25 @@
           "alt": "Two Shure SM7B microphones"
         }
       ],
-      "episodes_title": "Watch full episodes we've filmed",
+      "episodes_title": "Watch full episodes on each set",
       "episodes": [
         {
           "id": "1Rn4SDgoR0c",
           "poster": "https://i.ytimg.com/vi/1Rn4SDgoR0c/maxresdefault.jpg",
           "title": "MEA Treasurers",
-          "host": "Series with Mohamad Kortam, episode 20"
+          "host": "Tron set, with Mohamad Kortam"
         },
         {
           "id": "hVU9kxIbhVU",
           "poster": "https://i.ytimg.com/vi/hVU9kxIbhVU/maxresdefault.jpg",
           "title": "Gulf for Good: The Podcast",
-          "host": "Series with Natalie Crampton, episode 9"
+          "host": "Ciera set, with Natalie Crampton"
+        },
+        {
+          "id": "a_ybB9pMkak",
+          "poster": "https://i.ytimg.com/vi/a_ybB9pMkak/maxresdefault.jpg",
+          "title": "Couple Minutes",
+          "host": "Contemporary set, episode 1"
         }
       ]
     }
