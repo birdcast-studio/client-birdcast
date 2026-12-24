@@ -113,17 +113,32 @@
           {{ end }}
         </div>
         <script>
-        document.querySelectorAll('.seo-gallery__video').forEach(function(a){
-          a.addEventListener('click',function(e){
-            if(e.metaKey||e.ctrlKey||e.shiftKey) return;
-            e.preventDefault();
-            var f=document.createElement('iframe');
-            f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.video+'?autoplay=1&rel=0';
-            f.title=a.dataset.title; f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen=true;
-            f.referrerPolicy='strict-origin-when-cross-origin';
-            f.className='seo-gallery__player'; a.replaceWith(f); f.focus();
+        (function(){
+          var players=[],api;
+          function pauseOthers(me){players.forEach(function(p){if(p!==me&&p.pauseVideo)p.pauseVideo();});}
+          function loadApi(){
+            return api=api||new Promise(function(done){
+              if(window.YT&&YT.Player) return done();
+              var prev=window.onYouTubeIframeAPIReady;
+              window.onYouTubeIframeAPIReady=function(){if(prev)prev();done();};
+              var j=document.createElement('script'); j.src='https://www.youtube.com/iframe_api'; document.head.appendChild(j);
+            });
+          }
+          document.querySelectorAll('.seo-gallery__video').forEach(function(a){
+            a.addEventListener('click',function(e){
+              if(e.metaKey||e.ctrlKey||e.shiftKey) return;
+              e.preventDefault(); pauseOthers();
+              var f=document.createElement('iframe');
+              f.src='https://www.youtube-nocookie.com/embed/'+a.dataset.video+'?autoplay=1&rel=0&playsinline=1&enablejsapi=1&origin='+encodeURIComponent(location.origin);
+              f.title=a.dataset.title; f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen=true;
+              f.referrerPolicy='strict-origin-when-cross-origin';
+              f.className='seo-gallery__player'; a.replaceWith(f); f.focus();
+              loadApi().then(function(){
+                players.push(new YT.Player(f,{events:{onStateChange:function(ev){if(ev.data===1)pauseOthers(ev.target);}}}));
+              });
+            });
           });
-        });
+        })();
         </script>
         {{ end }}
         <h3 class="seo-gallery__subtitle">{{ .setup_title }}</h3>
